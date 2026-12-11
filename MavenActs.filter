@@ -1,322 +1,10 @@
-###---------------------------------------------------------------------------------------------Campaign---------------------------------------------------------------------------------------------
+#####---------------------------------------------------------------------------------------------EndGame---------------------------------------------------------------------------------------------
 
-Show
-Class "Flask"
-	AreaLevel < 65
-Show
-Class "Currency"
-BaseType "Scroll of Wisdom" 
-	AreaLevel < 65
-	SetFontSize 35
+####---------------------------------------------------------------------------------------------Currency&Drops---------------------------------------------------------------------------------------------
 
-Show
-BaseType "Uncut Support"
-	AreaLevel < 65
-	SetFontSize 35
-	SetTextColor 255 255 255 255
-	PlayEffect Grey
-	MinimapIcon 1 Grey Triangle
+###--------------------------------------------------------------Currency--------------------------------------------------------------
 
-Show
-BaseType "Uncut Skill"
-	AreaLevel < 65
-	SetFontSize 35
-	SetTextColor 255 255 255 255
-	PlayEffect White
-	MinimapIcon 1 White Triangle
-
-Show
-BaseType "Uncut Spirit"
-	AreaLevel < 65
-	SetFontSize 35
-	SetTextColor 171 230 249 255
-	PlayEffect Cyan
-	MinimapIcon 1 Cyan Triangle
-
-###---------------------------------------------------------------------------------------------Pinnacle Keys-----------------------------------------------------------------------------------------------
-Show
-Class "Pinnacle Keys"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Red
-	MinimapIcon 1 Red Square
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-
-###---------------------------------------------------------------------------------------------League Specific---------------------------------------------------------------------------------------------
-
-##--------------------------------------------------------------Abyss--------------------------------------------------------------
-
-Show 
-Class "Map Fragments"
-BaseType "Kulemak's Invitation"
-	SetFontSize 40
-	SetTextColor 255 255 255
-	PlayEffect Green
-	MinimapIcon 0 Green Diamond
-	DisableDropSound True
-
-Show
-Class "Socketable"
-BaseType "Gaze"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Green
-	MinimapIcon 1 Green Pentagon
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-Show
-Class "Currency"
-BaseType "Jawbone"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Green
-	MinimapIcon 1 Green Circle
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-Show
-Class "Currency"
-BaseType "Rib"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Green
-	MinimapIcon 1 Green Circle
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-Show
-Class "Currency"
-BaseType "Collarbone"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Green
-	MinimapIcon 1 Green Circle
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-##--------------------------------------------------------------Ritual----------------------------------------------------------------
-
-Show
-Class "Omen"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Red
-	MinimapIcon 1 Red Diamond
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-##--------------------------------------------------------------Essences--------------------------------------------------------------
-
-Show 
-BaseType "Essence" 
-	SetFontSize 40
-	SetTextColor 70 181 175 255
-	PlayAlertSound 2 300
-	PlayEffect Cyan
-	MinimapIcon 1 Cyan UpsideDownHouse
-	DisableDropSound True
-	CustomAlertSound "2.mp3" 283
-
-##--------------------------------------------------------------Delirium--------------------------------------------------------------
-
-Show
-BaseType "Liquid" 
-	SetFontSize 40
-	SetTextColor 200 200 200 255
-	PlayEffect Grey
-	MinimapIcon 1 Grey Raindrop
-	DisableDropSound True
-	CustomAlertSound "2.mp3" 283
-
-Show
-BaseType = "Simulacrum Splinter" 
-	SetFontSize 40
-	SetTextColor 200 200 200 255
-	PlayEffect Grey
-	MinimapIcon 0 Grey Raindrop
-	DisableDropSound True
-	CustomAlertSound "3.mp3" 283
-
-Show
-BaseType = "Simulacrum" 
-	SetFontSize 40
-	SetTextColor 200 200 200 255
-	PlayEffect Grey
-	MinimapIcon 0 Grey Raindrop
-	DisableDropSound True
-	CustomAlertSound "3Oh amazing.mp3" 283
-
-##--------------------------------------------------------------Breach--------------------------------------------------------------
-
-Show
-BaseType = "Catalyst"
-	SetFontSize 40
-	SetTextColor 130 37 126 255
-	PlayEffect Purple
-	MinimapIcon 1 Purple Moon
-	DisableDropSound True
-	CustomAlertSound "2.mp3" 283
-
-Show
-BaseType = "Breach Splinter"
-	SetFontSize 40
-	SetTextColor 130 37 126 255
-	PlayEffect Purple
-	MinimapIcon 0 Purple Moon
-	DisableDropSound True
-	CustomAlertSound "3.mp3" 283
-
-Show
-BaseType = "Breachstone"
-	SetFontSize 40
-	SetTextColor 130 37 126 255
-	PlayEffect Purple
-	MinimapIcon 0 Purple Moon
-	DisableDropSound True
-	CustomAlertSound "3Oh amazing.mp3" 283 
-
-Show
-BaseType = "Breach Ring"
-	SetFontSize 40
-	SetTextColor 130 37 126 255
-	PlayEffect Purple
-	MinimapIcon 1 Purple Moon
-	DisableDropSound True
-	CustomAlertSound "4.mp3" 283 
-
-##--------------------------------------------------------------Expedition--------------------------------------------------------------
-
-Show
-BaseType "Logbook"
-	SetFontSize 45
-	SetTextColor 43 69 128 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 0 Blue Kite
-	DisableDropSound True
-	CustomAlertSound "3Oh amazing.mp3" 283
-
-Show
-BaseType "Artifact"
-	SetFontSize 45
-	SetTextColor 43 69 128 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 2 Blue Kite
-	DisableDropSound True
-	CustomAlertSound "2.mp3" 283
-
-Show
-BaseType "Exotic Coinage"
-	SetFontSize 45
-	SetTextColor 43 69 128 255
-	PlayAlertSound 3 300
-	PlayEffect Blue
-	MinimapIcon 1 Blue Kite
-	DisableDropSound True
-	CustomAlertSound "3.mp3" 283
-
-###---------------------------------------------------------------------------------------------Trial Specific---------------------------------------------------------------------------------------------
-
-##--------------------------------------------------------------Ultimatum Trial--------------------------------------------------------------
-
-Show 
-BaseType "Ultimatum" 
-	SetFontSize 45
-	SetTextColor 160 37 30 255
-	PlayAlertSound 2 300
-	PlayEffect Red
-	MinimapIcon 1 Red Star
-	DisableDropSound True
-	CustomAlertSound "2.mp3" 283
-
-##--------------------------------------------------------------Sekhema Trial--------------------------------------------------------------
-
-Show 
-BaseType "Djinn" 
-	SetFontSize 45
-	SetTextColor 186 102 42 255
-	PlayAlertSound 2 300
-	PlayEffect Brown
-	MinimapIcon 1 Brown Star
-	DisableDropSound True
-	CustomAlertSound "2.mp3" 283
-
-Show 
-BaseType "Relic" 
-	SetFontSize 45
-	SetTextColor 186 102 42 255
-	PlayAlertSound 2 300
-	PlayEffect Brown
-	MinimapIcon 1 Brown Star
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-Show 
-BaseType "Key" 
-	SetFontSize 45
-	SetTextColor 161 158 169 255
-	PlayAlertSound 2 300
-	PlayEffect Grey
-	MinimapIcon 2 White Star
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
-
-#-------------------------------Jewels-------------------------------
-
-Show 
-Class "Jewel"
-BaseType "Time-Lost"
-	SetFontSize 35
-	SetBorderColor 103 194 223 255
-	PlayEffect Orange
-	MinimapIcon 1 Orange Star	
-
-Show 
-Class "Jewel"
-BaseType "Emerald"
-	SetFontSize 35
-	SetBorderColor 103 194 223 255
-	PlayEffect Green
-	MinimapIcon 1 Green Star	
-
-Show 
-Class "Jewel"
-BaseType "Ruby"
-	SetFontSize 35
-	SetBorderColor 103 194 223 255
-	PlayEffect Red
-	MinimapIcon 1 Red Star
-
-Show 
-Class "Jewel"
-BaseType "Sapphire" 
-	SetFontSize 35
-	SetBorderColor 103 194 223 255
-	PlayEffect Blue
-	MinimapIcon 1 Blue Star	
-
-Show 
-Class "Jewel"
-BaseType "Diamond" 
-	SetFontSize 35
-	SetBorderColor 103 194 223 255
-	PlayEffect White
-	MinimapIcon 1 White Star
-
-Show 
-Class "Jewel"
-	SetFontSize 35
-	SetBorderColor 103 194 223 255
-	PlayEffect Grey
-	MinimapIcon 1 Grey Star	
-
-###---------------------------------------------------------------------------------------------Currency---------------------------------------------------------------------------------------------
-
-##--------------------------------------------------------------Jeweller's Orb--------------------------------------------------------------
+#--------------------------------------------------------------Jeweller's Orb--------------------------------------------------------------
 
 Show 
 Class "Currency"
@@ -326,51 +14,64 @@ BaseType "Perfect Jeweller's Orb"
 	SetBackgroundColor 98 56 39 255
 	PlayAlertSound 1 300
 	PlayEffect Brown
-	MinimapIcon 0 Brown Circle
+	MinimapIcon 1 Brown Circle
 	DisableDropSound True
 	CustomAlertSound "5Ahh_worth.mp3" 283
 
-Show 
+Show
 Class "Currency"
-BaseType "Greater Jeweller's Orb" 
-	SetFontSize 45
+BaseType "Greater Jeweller's Orb"
+	SetFontSize 35
 	SetTextColor 200 200 200 255
 	SetBackgroundColor 98 56 39 255
 	PlayAlertSound 1 300
 	PlayEffect Brown
-	MinimapIcon 1 Brown Circle
+	MinimapIcon 2 Brown Circle
 	DisableDropSound True
 	CustomAlertSound "3Ahh_beautiful.mp3" 283
 
-Show 
+Show
 Class "Currency"
 BaseType "Lesser Jeweller's Orb"
-	SetFontSize 45
+AreaLevel < 74
+AreaLevel > 64
+	SetFontSize 25
 	SetTextColor 155 155 155 255
 	SetBackgroundColor 98 56 39 255
-	PlayAlertSound 2 300
 	PlayEffect Brown
-	MinimapIcon 2 Brown Circle
-	DisableDropSound True
-	CustomAlertSound "2Special_mine.mp3" 283
 
-##--------------------------------------------------------------Basic Currency--------------------------------------------------------------
+Hide
+Class "Currency"
+BaseType "Lesser Jeweller's Orb" "Greater Jeweller's Orb" "Perfect Jeweller's Orb"
+AreaLevel > 64
+
+#-------------------------------Reliquary Keys-------------------------------
+
+Show
+BaseType "Reliquary Key"
+	SetFontSize 40
+	SetTextColor 102 38 171
+	SetBorderColor 255 255 255
+	SetBackgroundColor 251 191 255
+	PlayEffect White
+	MinimapIcon 2 Pink Circle
+	CustomAlertSound "1.mp3" 283
 
 #-------------------------------T0 currency-------------------------------
 
 Show 
 Class "Currency"
-BaseType "Mirror of Kalandra" "Mirror Shard"
+BaseType "Mirror of Kalandra" "Mirror Shard" "Hinekora's Lock" "Albino Rhoa Feather"
 	SetFontSize 40
 	SetTextColor 255 255 255 255
 	SetBackgroundColor 240 90 35 255
 	PlayAlertSound 1 300
-	PlayEffect Red
-	MinimapIcon 0 Red Circle
+	PlayEffect Grey
+	MinimapIcon 0 White Circle
 	DisableDropSound True
 	CustomAlertSound "5You_did_well.mp3" 283
 
-Show 
+Show
 Class "Currency"
 BaseType "Orb of Annulment"
 	SetFontSize 40
@@ -378,9 +79,21 @@ BaseType "Orb of Annulment"
 	SetBackgroundColor 255 255 255 255
 	PlayAlertSound 1 300
 	PlayEffect White
-	MinimapIcon 0 White Circle
+	MinimapIcon 1 White Circle
 	DisableDropSound True
 	CustomAlertSound "5Ahh_that.mp3" 283
+
+Show
+Class "Currency"
+BaseType "Cryptic Key"
+	SetFontSize 40
+	SetTextColor 0 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 1 300
+	PlayEffect White
+	MinimapIcon 1 White Circle
+	DisableDropSound True
+	CustomAlertSound "5.mp3" 283
 
 #-------------------------------T1 currency-------------------------------
 
@@ -390,28 +103,141 @@ BaseType "Fracturing Orb" "Fracturing Shard"
 	SetFontSize 40
 	SetTextColor 255 255 255 255
 	SetBackgroundColor 255 90 35 255
-	PlayEffect Orange
-	MinimapIcon 1 Orange Circle
+	PlayEffect White
+	MinimapIcon 0 Orange Circle
 	DisableDropSound True
 	CustomAlertSound "3Ahh_fascinating.mp3" 283
 
 Show 
 Class "Currency"
-BaseType "Divine Orb"
-	SetFontSize 40
+BaseType "Orb of Chance"
+AreaLevel > 64
+	SetFontSize 35
 	SetTextColor 255 255 255 255
-	SetBackgroundColor 240 90 35 255
-	PlayAlertSound 1 300
-	PlayEffect Orange
-	MinimapIcon 0 Orange Circle
+	SetBackgroundColor 255 190 75 255
+	SetBorderColor 0 0 0 255
+	PlayEffect Yellow
+	MinimapIcon 1 Orange Circle
 	DisableDropSound True
-	CustomAlertSound "4Divine.mp3" 283
+	CustomAlertSound "2Uu_brutal.mp3" 283
 
 Show 
 Class "Currency"
-BaseType "Exalted Orb"
+BaseType "Vaal Orb"
+AreaLevel > 64
+	SetFontSize 35
+	SetTextColor 225 0 0 255
+	SetBackgroundColor 74 10 10 255
+	PlayEffect Red
+	MinimapIcon 2 Red Circle
+	DisableDropSound True
+	CustomAlertSound "2Uu_brutal.mp3" 283
+
+#-------------------------------T2 Currency-------------------------------
+
+Show 
+AreaLevel > 64
+Class "Currency"
+BaseType "Chance Shard"
+	SetFontSize 25
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 255 190 75 255
+	SetBorderColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 2 Orange Circle
+	DisableDropSound True
+
+Show 
+AreaLevel > 64
+Class "Currency"
+BaseType "Gemcutter's Prism" "Glassblower's Bauble"
+	SetFontSize 35
+	SetTextColor 162 151 207 255
+	SetBackgroundColor 30 190 190 100
+	PlayEffect Pink
+	MinimapIcon 1 Pink Circle
+	DisableDropSound True
+	CustomAlertSound "2Mm_delicious.mp3" 283
+
+
+#-------------------------------Divine------------------------------- 
+
+Show 
+AreaLevel > 64
+Class "Currency"
+BaseType "Divine Orb"
 	SetFontSize 40
 	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 240 90 35 255
+	PlayAlertSound 1 300
+	PlayEffect Orange
+	MinimapIcon 1 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "4Divine.mp3" 283
+
+#-------------------------------Chaos-------------------------------
+
+Show 
+Class "Currency"
+BaseType "Perfect Chaos Orb"
+	SetFontSize 45
+	SetTextColor 222 176 91 255
+	SetBorderColor 222 176 91 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Yellow
+	MinimapIcon 0 Yellow Circle
+	DisableDropSound True
+	CustomAlertSound "4Chaos.mp3" 283
+
+Show 
+Class "Currency"
+BaseType "Greater Chaos Orb"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 222 176 91 255
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
+	DisableDropSound True
+	CustomAlertSound "3Chaos.mp3" 283
+
+Show 
+AreaLevel > 64
+Class "Currency"
+BaseType "Chaos Orb"
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 222 176 91 255
+	PlayEffect Yellow
+	MinimapIcon 2 Yellow Circle
+	DisableDropSound True
+
+Hide
+Class "Currency"
+BaseType "Chaos Orb" "Greater Chaos Orb" "Perfect Chaos Orb"
+AreaLevel > 64 
+
+#-------------------------------Exalted-------------------------------
+
+Show 
+Class "Currency"
+BaseType "Perfect Exalted Orb"
+	SetFontSize 45
+	SetTextColor 240 90 35 255
+	SetBorderColor 240 90 35 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Orange
+	MinimapIcon 0 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "4Exalted.mp3" 283
+
+Show 
+Class "Currency"
+BaseType "Greater Exalted Orb"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
 	SetBackgroundColor 240 90 35 255
 	PlayEffect Orange
 	MinimapIcon 1 Orange Circle
@@ -420,324 +246,2198 @@ BaseType "Exalted Orb"
 
 Show 
 Class "Currency"
-BaseType "Chaos Orb"
-	SetFontSize 40
+BaseType "Exalted Orb"
+AreaLevel > 64 
+	SetFontSize 35
 	SetTextColor 255 255 255 255
-	SetBackgroundColor 222 176 91 255
-	PlayEffect Yellow
-	MinimapIcon 1 Yellow Circle
-	DisableDropSound True
-	CustomAlertSound "3Chaos.mp3" 283
+	SetBackgroundColor 240 90 35 255
+	PlayEffect Orange
+	MinimapIcon 2 Orange Circle
+
+Hide
+Class "Currency"
+BaseType "Exalted Orb" "Greater Exalted Orb" "Perfect Exalted Orb"
+AreaLevel > 64 
+
+#-------------------------------Regal Orbs-------------------------------
 
 Show 
 Class "Currency"
-BaseType "Orb of Chance"
-	SetFontSize 40
-	SetTextColor 255 255 255 255
-	SetBackgroundColor 255 190 75 255
-	SetBorderColor 0 0 0 255
+BaseType "Perfect Regal Orb"
+	SetFontSize 45
+	SetTextColor 49 55 143 255
+	SetBorderColor 210 143 51 255
+	SetBackgroundColor 255 255 255
 	PlayEffect Yellow
-	MinimapIcon 1 Yellow Circle
-	DisableDropSound True
-	CustomAlertSound "2Uu_brutal.mp3" 283
-
-Show 
-Class "Currency"
-BaseType "Orb of Alchemy"
-	SetFontSize 40
-	SetTextColor 0 0 0 255
-	SetBackgroundColor 255 190 75 255
-	SetBorderColor 0 0 0 255
-	PlayEffect Yellow
-	MinimapIcon 1 Yellow Circle
-	DisableDropSound True
-	CustomAlertSound "2Uu_brutal.mp3" 283
-
-Show 
-Class "Currency"
-BaseType "Vaal Orb"
-	SetFontSize 40
-	SetTextColor 225 0 0 255
-	SetBackgroundColor 74 10 10 255
-	PlayEffect Red
-	MinimapIcon 1 Red Circle
-	DisableDropSound True
-	CustomAlertSound "2Uu_brutal.mp3" 283
-
-#-------------------------------T2 Currency-------------------------------
-
-Show 
-Class "Currency"
-BaseType "Chance Shard"
-	SetFontSize 40
-	SetTextColor 255 255 255 255
-	SetBackgroundColor 255 190 75 255
-	SetBorderColor 255 255 255 255
-	PlayEffect Yellow
-	MinimapIcon 1 Yellow Circle
-	DisableDropSound True
-	CustomAlertSound "2Uh unusual.mp3" 283
-
-Show 
-Class "Currency"
-BaseType "Gemcutter's Prism" "Glassblower's Bauble"
-	SetFontSize 40
-	SetTextColor 162 151 207 255
-	SetBackgroundColor 30 190 190 100
-	PlayEffect Yellow
-	MinimapIcon 1 Yellow Circle
+	MinimapIcon 1 Blue Circle
 	DisableDropSound True
 	CustomAlertSound "2Mm_delicious.mp3" 283
 
 Show 
 Class "Currency"
-BaseType "Regal Orb"
-	SetFontSize 40
-	SetTextColor 49 55 143 255
-	SetBackgroundColor 210 143 51 200
-	PlayEffect Yellow
-	MinimapIcon 2 Yellow Circle
-	DisableDropSound True
-	CustomAlertSound "2Uh unusual.mp3" 283
-
-Show 
-Class "Currency"
-BaseType "Regal Shard" 
+BaseType "Greater Regal Orb"
 	SetFontSize 35
-	SetTextColor 49 55 143 255
+	SetTextColor 255 255 255 200
+	SetBorderColor 49 55 143 255
 	SetBackgroundColor 210 143 51 200
 	PlayEffect Yellow
-	MinimapIcon 2 Yellow Circle
+	MinimapIcon 2 Blue Circle
 	DisableDropSound True
 	CustomAlertSound "2Uh unusual.mp3" 283
 
 Show 
 Class "Currency"
-BaseType "Artificer's Orb" 
-SetFontSize 40
-	SetTextColor 20 0 40 255
-	SetBackgroundColor 149 150 155 255
-	PlayAlertSound 2 300
-	PlayEffect Grey
-	MinimapIcon 1 Grey Circle
+BaseType "Regal Orb"
+AreaLevel > 64 
+	SetFontSize 30
+	SetTextColor 49 55 143 255
+	SetBackgroundColor 210 143 51 200
+
+Hide
+Class "Currency"
+BaseType "Regal Shard" "Regal Orb" "Greater Regal Orb" "Perfect Regal Orb"
+AreaLevel > 64 
+
+#-------------------------------Orbs of Augmentation-------------------------------
+
+Show 
+Class "Currency" 
+BaseType "Perfect Orb of Augmentation"
+	SetFontSize 40
 	DisableDropSound True
-	CustomAlertSound "2Uh unusual.mp3" 283
+	SetTextColor 78 155 255 200
+	SetBorderColor 78 180 255 200
+	SetBackgroundColor 255 255 255 210
+	PlayEffect Blue
+	MinimapIcon 0 Blue Circle
+	CustomAlertSound "1Ah.mp3" 283
 
 Show 
 Class "Currency"
-BaseType "Blacksmith's Whetstone" "Armourer's Scrap" "Arcanist's Etcher"
-	SetFontSize 40
-	SetTextColor 20 0 40 255
-	SetBackgroundColor 149 150 155 255
-	PlayAlertSound 2 300
-	PlayEffect Grey
-	MinimapIcon 2 Grey Circle
+BaseType "Greater Orb of Augmentation"
+	SetFontSize 35
 	DisableDropSound True
-	CustomAlertSound "1Good.mp3" 283
-
-#-------------------------------T3 Currency-------------------------------
-
-Show 
-Class "Currency"
-BaseType "Artificer's Shard"
-	SetFontSize 40
-	SetTextColor 20 0 40 255
-	SetBackgroundColor 149 150 155 255
-	PlayAlertSound 2 300
-	PlayEffect Grey
-	MinimapIcon 2 Grey Circle
-	DisableDropSound True
+	SetTextColor 255 255 255 210
+	SetBorderColor 255 255 255 210
+	SetBackgroundColor 78 180 255 185
+	PlayEffect Blue
+	MinimapIcon 2 Blue Circle
 	CustomAlertSound "1.mp3" 283
 
 Show 
 Class "Currency"
 BaseType "Orb of Augmentation"
-	SetFontSize 35
+AreaLevel > 64 
+	SetFontSize 20
 	DisableDropSound True
 	SetTextColor 78 180 255 185
+	
+Hide
+Class "Currency"
+BaseType "Orb of Augmentation" "Greater Orb of Augmentation" "Perfect Orb of Augmentation"
+AreaLevel > 64
+
+#-------------------------------Orbs of Transmutation-------------------------------
+
+Show 
+Class "Currency" 
+BaseType "Perfect Orb of Transmutation"
+	SetFontSize 40
+	DisableDropSound True
+	SetTextColor 58 95 170 255
+	SetBorderColor 58 95 170 255
+	SetBackgroundColor 255 255 255 210
+	PlayEffect Blue
+	MinimapIcon 1 Blue Circle
+	CustomAlertSound "1Ah.mp3" 283
+
+Show 
+Class "Currency"
+BaseType "Greater Orb of Transmutation"
+	SetFontSize 35
+	DisableDropSound True
+	SetTextColor 255 255 255 210
+	SetBorderColor 255 255 255 210
+	SetBackgroundColor 58 95 170 255
 	PlayEffect Blue
 	MinimapIcon 2 Blue Circle
 	CustomAlertSound "1.mp3" 283
 
 Show 
 Class "Currency"
-BaseType "Orb of Transmutation" "Transmutation Shard" 
-	SetFontSize 35
+BaseType "Orb of Transmutation"
+AreaLevel > 64
+	SetFontSize 25
 	DisableDropSound True
 	SetTextColor 58 95 170 255
-	PlayEffect Blue
-	MinimapIcon 2 Blue Circle
-	CustomAlertSound "1.mp3" 283
+
+Hide
+Class "Currency"
+BaseType "Transmutation Shard" "Orb of Transmutation" "Greater Orb of Transmutation" "Perfect Orb of Transmutation"
+AreaLevel > 64
 
 #-------------------------------T4 Currency-------------------------------
 
-Show
+Show 
+AreaLevel > 64
 Class "Currency"
-BaseType "Scroll of Wisdom" 
+BaseType "Orb of Alchemy"
 	SetFontSize 35
+	SetTextColor 0 0 0 255
+	SetBackgroundColor 255 190 75 255
+	SetBorderColor 0 0 0 255
+	DisableDropSound True
+
+Show 
+AreaLevel > 64
+Class "Currency"
+BaseType "Artificer's Orb" 
+SetFontSize 30
+	SetTextColor 20 0 40 255
+	SetBackgroundColor 149 150 155 255
+	DisableDropSound True
+
+Show 
+AreaLevel > 64
+Class "Currency"
+BaseType "Blacksmith's Whetstone" "Armourer's Scrap" "Arcanist's Etcher"
+	SetFontSize 30
+	SetTextColor 20 0 40 255
+	SetBackgroundColor 149 150 155 255
+	DisableDropSound True
+
+#-------------------------------Hide t6-7-------------------------------
+
+Hide
+AreaLevel > 64
+Class "Currency"
+BaseType "Scroll of Wisdom" "Artificer's Shard"
+
 
 #-------------------------------Gold-------------------------------
 
 Show 
 Class "Currency"
 BaseType "Gold"
-StackSize >= 1000
-	SetFontSize 30
-	SetTextColor 180 180 180 255
-	SetBorderColor 20 0 40 255
-	SetBackgroundColor 20 0 40 180
-	MinimapIcon 2 Red Cross
-	DisableDropSound True	
-
-Show 
-Class "Currency"
-BaseType "Gold"
-StackSize >= 500
-	SetFontSize 30
-	SetTextColor 180 180 180 255
-	SetBorderColor 20 0 40 255
-	SetBackgroundColor 20 0 40 180
-	MinimapIcon 2 Orange Cross
+	SetFontSize 25
 	DisableDropSound True
 
+###---------------------------------------------------------------------------------------------GEMs---------------------------------------------------------------------------------------------
+
+##--------------------------------------------------------------Linage--------------------------------------------------------------
+
+Show
+BaseType "Atziri's Communion" "Breachlord's Amalgam" "Breachlord's Rift" "Dialla's Desire" "Esh's Radiance" "Garukhan's Resolve" "Her Declaration" "Olroth's Conviction" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Tul's Stillness" "Uhtred's Exodus" "Uhtred's Omen" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
+SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Brown 
+	MinimapIcon 0 Brown Triangle
+	CustomAlertSound "5AllTheSpecialOnes.mp3" 283
+
+Show
+BaseType "Ahn's Citadel" "Amanamu's Tithe" "Arbiter's Ignition" "Atziri's Call" "Dreamer's Knell" "Esh's Prowess" "Hayoxi's Fulmination" "Khatal's Rejuvenation" "Medved's Felling" "Uhtred's Augury"
+SetFontSize 40
+	SetTextColor 53 13 13 255
+	SetBorderColor 53 13 13 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 1 300
+	PlayEffect Brown 
+	MinimapIcon 1 Brown Triangle
+	CustomAlertSound "4Captivating.mp3" 283
+
+Show
+BaseType "Ailith's Chimes" "Arakaali's Lust" "Arbiter's Reach" "Arjun's Medal" "Atalui's Bloodletting" "Atziri's Allure" "Atziri's Impatience" "Bhatair's Vengeance" "Daresso's Passion" "Doedre's Undoing" "Dominus' Grasp" "Einhar's Beastrite" "Eonyr's Thunder" "Helbrym's Hide" "Ixchel's Torment" "Kalisa's Crescendo" "Kaom's Madness" "Kulemak's Dominion" "Kurgal's Leash" "Morgana's Tempest" "Mórrigan's Insight" "Oisín's Oath" "Olroth's Hubris" "Prototype Seventeen" "Ratha's Assault" "Romira's Requital" "Sione's Temper" "Styrn's Ferocity" "Styrn's Mountain" "Tangmazu's Thurible" "Tasalio's Rhythm" "Tecrod's Revenge" "Trickster's Shard" "Tul's Avalanche" "Uhtred's Constellation" "Uhtred's Rite" "Uruk's Smelting" "Vilenta's Propulsion" "Vruun's Inevitability" "Xibaqua's Rending" "Zarokh's Refrain" "Zarokh's Revolt" "Zerphi's Infamy"
+SetFontSize 35
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 3 300
+	PlayEffect Brown 
+	MinimapIcon 2 Brown Triangle
+	CustomAlertSound "2CollectAnother.mp3" 283
+
+Show
+BaseType "Cirel's Cultivation" "Guatelitzi's Ablation" "Paquate's Pact" "Tacati's Ire" "Tawhoa's Tending" "Varashta's Blessing" "Vruun's Aftermath"
+SetFontSize 30
+	SetTextColor 188 96 37 255
+	PlayAlertSound 3 300
+	PlayEffect Brown
+	MinimapIcon 2 Brown Triangle
+	CustomAlertSound "1YesMIne.mp3" 283
+
+##--------------------------------------------------------------Spirit--------------------------------------------------------------
+
+#-------------------------------lvl 20-------------------------------
+
 Show 
-Class "Currency"
-BaseType "Gold"
-StackSize >= 100
+BaseType "Uncut Spirit Gem"
+GemLevel 20
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	SetBorderColor 171 230 249 204
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Cyan
+MinimapIcon 0 Cyan Triangle
+CustomAlertSound "2GemHighLvl.mp3" 283
+
+#-------------------------------lvl 19-------------------------------
+
+Show 
+BaseType "Uncut Spirit Gem"
+GemLevel 19
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	SetBorderColor 171 230 249 204
+	SetBackgroundColor 6 0 60 204
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+MinimapIcon 1 Cyan Triangle
+
+#-------------------------------Progression to lvl 19-------------------------------
+
+Show 
+BaseType "Uncut Spirit Gem"
+GemLevel 18
+AreaLevel <= 79
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	PlayEffect Cyan
+MinimapIcon 1 Cyan Triangle
+	
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 17
+AreaLevel <= 77
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	PlayEffect Cyan
+MinimapIcon 1 Cyan Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 16
+AreaLevel <= 73
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	PlayEffect Cyan
+MinimapIcon 1 Cyan Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 15
+AreaLevel <= 69
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	PlayEffect Cyan
+MinimapIcon 1 Cyan Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 14
+AreaLevel <= 65
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	PlayEffect Cyan
+MinimapIcon 1 Cyan Triangle
+
+#-------------------------------Catch All-------------------------------
+
+Show
+BaseType "Uncut Spirit"
+AreaLevel > 64
 	SetFontSize 30
-	SetTextColor 180 180 180 255
-	SetBorderColor 20 0 40 255
-	SetBackgroundColor 20 0 40 180
-	MinimapIcon 2 Yellow Cross
+	SetTextColor 171 230 249 255
+
+Show
+BaseType "Spirit"
+AreaLevel > 64
+	SetFontSize 25
+	SetTextColor 171 230 249 255
+
+##--------------------------------------------------------------Skill--------------------------------------------------------------
+
+#-------------------------------lvl 20-------------------------------
+
+Show 
+BaseType "Uncut Spirit Gem"
+GemLevel 20
+	SetFontSize 35
+	SetTextColor 110 110 110 255
+	SetBorderColor 0 0 0 204
+	SetBackgroundColor 229 229 229 204
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+	CustomAlertSound "2GemHighLvl.mp3" 283
+
+#-------------------------------lvl 19-------------------------------
+
+Show 
+BaseType "Uncut Spirit Gem"
+GemLevel 19
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 204
+	SetBackgroundColor 0 0 0 102
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+#-------------------------------Progression to lvl 19-------------------------------
+
+Show 
+BaseType "Uncut Spirit Gem"
+GemLevel 18
+AreaLevel <= 79
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 17
+AreaLevel <= 77
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 16
+AreaLevel <= 73
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 15
+AreaLevel <= 69
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+Show
+BaseType "Uncut Spirit Gem"
+GemLevel 14
+AreaLevel <= 65
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+
+
+#-------------------------------Catch All-------------------------------
+
+Show
+BaseType "Uncut Skill"
+AreaLevel > 64
+	SetFontSize 30
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
+
+Show
+BaseType "Skill"
+AreaLevel > 64
+	SetFontSize 25
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 2 White Triangle
+	
+##--------------------------------------------------------------Support--------------------------------------------------------------
+
+Show
+BaseType "Uncut Support"
+AreaLevel < 79	
+AreaLevel > 64	
+	SetFontSize 35
+	SetTextColor 165 165 165 255
+	PlayEffect Grey
+	MinimapIcon 1 Grey Triangle
+
+Show
+BaseType "Uncut Support"
+AreaLevel > 64	
+	SetFontSize 30
+	SetTextColor 165 165 165 255
+
+Show
+BaseType "Support"
+AreaLevel > 64	
+	SetFontSize 25
+	SetTextColor 165 165 165 255
+	PlayEffect Grey
+	MinimapIcon 2 Grey Triangle
+
+####---------------------------------------------------------------------------------------------Uniques---------------------------------------------------------------------------------------------
+
+###--------------------------------------------------------------[T1]--------------------------------------------------------------
+
+
+#-------------------------------Jewelry and Jewels-------------------------------
+
+Show
+Rarity Unique
+Class "Jewel"
+BaseType  "Emerald" "Ruby" "Sapphire" "Time-Lost Diamond" "Timeless Jewel"
+	SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Brown
+	MinimapIcon 0 Brown Diamond
+	CustomAlertSound "5AllTheSpecialOnes.mp3" 283
+
+Show 
+Rarity Unique
+BaseType "Ring"
+Sockets > 0
+	SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Brown
+	MinimapIcon 0 Brown Diamond
+	CustomAlertSound "5AllTheSpecialOnes.mp3" 283
+
+Show 
+Rarity Unique
+Class "Ring"
+BaseType "Ring"
+Mirrored True
+	SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Brown
+	MinimapIcon 0 Brown Diamond
+	CustomAlertSound "5AllTheSpecialOnes.mp3" 283
+
+#Show 
+#Rarity Unique
+#Class "Ring" "Belt" "Amulet" 
+
+#-------------------------------Mele-------------------------------
+
+#Show 
+#Rarity Unique
+#Class "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Talismans" "Two Hand Maces" "One Hand Maces" "Spears"
+	
+#-------------------------------Caster-------------------------------
+
+#Show
+#Rarity Unique
+#Class "Staves" "Sceptres" "Wands"
+
+#-------------------------------Ranged-------------------------------
+
+#Show 
+#Rarity Unique
+#Class "Bows" "Crossbows" "Quiver"
+
+#-------------------------------Off hands-------------------------------
+
+#Show
+#Rarity Unique
+#Class "Bucklers" "Foci" "Shields"
+
+#-------------------------------Armour-------------------------------
+
+#Show
+#Rarity Unique
+#Class "Body Armours" "Boots" "Gloves" "Helmets"
+
+#-------------------------------Armour-------------------------------
+
+#Show
+#Rarity Unique
+#Class "Tablet"
+
+
+#-------------------------------Catch All T1-------------------------------
+
+Show
+Rarity Unique
+BaseType "Aberrant Sledge" "Abyss Tablet" "Armoured Cap" "Chain Tiara" "Crucible Tower Shield" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Golden Charm" "Grand Manchettes" "Grand Spear" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ritual Tablet" "Runic Fork" "Sacred Focus" "Sapphire" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Spiral Wraps" "Stoic Sceptre" "Stone Charm" "Time-Lost Diamond" "Timeless Jewel" "Twisted Wand" "Unset Ring" "Vase Relic"
+SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Brown
+	MinimapIcon 0 Brown Star
+	CustomAlertSound "5AllTheSpecialOnes.mp3" 283
+
+###--------------------------------------------------------------[T2]--------------------------------------------------------------
+
+#-------------------------------Catch All T2-------------------------------
+
+Show
+Rarity Unique
+BaseType "Altar Robe" "Ancient Leggings" "Armoured Vest" "Array Buckler" "Ashbark Talisman" "Barbed Spear" "Brimmed Helm" "Broadhead Quiver" "Champion Cuirass" "Composite Bow" "Conqueror Plate" "Covert Hood" "Decorated Helm" "Diamond" "Elementalist Robe" "Embroidered Gloves" "Engraved Bracers" "Giant Maul" "Glacial Fortress" "Grand Cuisses" "Grand Regalia" "Heartwood Shortbow" "Heavy Crown" "Intricate Crest Shield" "Iron Crown" "Ironclad Vestments" "Morning Star" "Ornate Ringmail" "Permafrost Staff" "Primal Markings" "Reflecting Staff" "Sacrificial Regalia" "Shortbow" "Temple Tablet" "Thawing Charm" "Transcendent Mana Flask" "Trarthan Cannon" "Tribal Mask" "Two-Stone Ring" "Veridical Chain"
+SetFontSize 40
+	SetTextColor 53 13 13 255
+	SetBorderColor 53 13 13 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+	CustomAlertSound "4Captivating.mp3" 283
+
+
+###--------------------------------------------------------------Special Droped--------------------------------------------------------------
+
+##-------------------------------Multi Base High Value-------------------------------
+
+Show
+Rarity Unique
+BaseType "Stellar Amulet"
+	SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Diamond
+	CustomAlertSound "4Hilarious.mp3" 283
+
+#-------------------------------Belts-------------------------------
+
+Show
+Rarity Unique
+BaseType "Heavy Belt" "Utility Belt"
+	SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Diamond
+	CustomAlertSound "4Hilarious.mp3" 283
+
+#-------------------------------Tablets-------------------------------
+
+Show
+Rarity Unique
+BaseType "Irradiated Tablet"
+	SetFontSize 45
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Square
+	CustomAlertSound "4Hilarious.mp3" 283
+
+##-------------------------------Twice Corrupted-------------------------------
+
+#-------------------------------Jewelry and Jewels-------------------------------
+
+Show 
+Rarity Unique
+Class "Ring" "Belt" "Amulet" "Jewel"
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Diamond
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+
+#-------------------------------Mele-------------------------------
+
+Show 
+Rarity Unique
+Class "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Talismans" "Two Hand Maces" "One Hand Maces" "Spears"
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Kite
+	CustomAlertSound "4ExoticGifts.mp3" 283
+	
+#-------------------------------Caster-------------------------------
+
+Show
+Rarity Unique
+Class "Staves" "Sceptres" "Wands"
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Moon
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Ranged-------------------------------
+
+Show 
+Rarity Unique
+Class "Bows" "Crossbows" "Quiver"
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Cross
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Off hands-------------------------------
+
+Show
+Rarity Unique
+Class "Bucklers" "Foci" "Shields"
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown UpsideDownHouse
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Armour-------------------------------
+
+Show
+Rarity Unique
+Class "Body Armours" "Boots" "Gloves" "Helmets"
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Hexagon
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Catch ALL-------------------------------
+
+Show
+Rarity Unique
+TwiceCorrupted True
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+	CustomAlertSound "4ExoticGifts.mp3" 283
+	
+
+##-------------------------------vaal mod-------------------------------
+
+#-------------------------------Jewelry and Jewels-------------------------------
+
+Show 
+Rarity Unique
+Class "Ring" "Belt" "Amulet" "Jewel"
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Diamond
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+
+#-------------------------------Mele-------------------------------
+
+Show 
+Rarity Unique
+Class "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Talismans" "Two Hand Maces" "One Hand Maces" "Spears"
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Kite
+	CustomAlertSound "4ExoticGifts.mp3" 283
+	
+#-------------------------------Caster-------------------------------
+
+Show
+Rarity Unique
+Class "Staves" "Sceptres" "Wands"
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Moon
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Ranged-------------------------------
+
+Show 
+Rarity Unique
+Class "Bows" "Crossbows" "Quiver"
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Cross
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Off hands-------------------------------
+
+Show
+Rarity Unique
+Class "Bucklers" "Foci" "Shields"
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown UpsideDownHouse
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Armour-------------------------------
+
+Show
+Rarity Unique
+Class "Body Armours" "Boots" "Gloves" "Helmets"
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Hexagon
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+#-------------------------------Catch ALL-------------------------------
+
+Show
+Rarity Unique
+HasVaalUniqueMod True
+	SetTextColor 200 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+	CustomAlertSound "4ExoticGifts.mp3" 283
+	
+##-------------------------------Exeptional Quality-------------------------------
+
+#-------------------------------Jewelry-------------------------------
+
+Show 
+Rarity Unique
+Class "Ring" "Belt" "Amulet"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 195 195 195 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Diamond
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+
+#-------------------------------Mele-------------------------------
+
+Show 
+Rarity Unique
+Class "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Talismans" "Two Hand Maces" "One Hand Maces" "Spears"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 195 195 195 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Kite
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+	
+#-------------------------------Caster-------------------------------
+
+Show
+Rarity Unique
+Class "Staves" "Sceptres" "Wands"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 195 195 195 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Moon
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+#-------------------------------Ranged-------------------------------
+
+Show 
+Rarity Unique
+Class "Bows" "Crossbows"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 195 195 195 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Cross
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+#-------------------------------Off hands-------------------------------
+
+Show
+Rarity Unique
+Class "Bucklers" "Foci" "Shields"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 195 195 195 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown UpsideDownHouse
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+#-------------------------------Armour-------------------------------
+
+Show
+Rarity Unique
+Class "Body Armours" "Boots" "Gloves" "Helmets"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 195 195 195 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Hexagon
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+
+#-------------------------------Charm-------------------------------
+
+Show
+Rarity Unique
+Class "Charm"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Raindrop
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+
+#-------------------------------Flask-------------------------------
+
+Show
+Rarity Unique
+Class "Flask"
+Quality >= 21
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Raindrop
+	CustomAlertSound "4FavouriteOutcome2.mp3" 283
+
+##-------------------------------Exeptional Sockets-------------------------------
+
+#-------------------------------Mele-------------------------------
+
+Show 
+Sockets >= 3
+Rarity Unique
+Class "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Talismans" "Two Hand Maces"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Kite
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+
+Show
+Sockets >= 2
+Rarity Unique
+Class "One Hand Maces" "Spears"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Kite
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+
+#-------------------------------Caster-------------------------------
+
+Show
+Sockets >= 3
+Rarity Unique
+Class "Staves"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Moon
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+
+Show
+Sockets >= 2
+Rarity Unique
+Class "Sceptres" "Wands"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Moon
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+	
+
+#-------------------------------Ranged-------------------------------
+
+Show 
+Sockets >= 3
+Rarity Unique
+Class "Bows" "Crossbows"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown Cross
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+
+#-------------------------------Off hands-------------------------------
+
+Show
+Sockets >= 2
+Rarity Unique
+Class "Bucklers" "Foci" "Shields"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 0 Brown UpsideDownHouse
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+
+#-------------------------------Armour-------------------------------
+
+Show
+Sockets >= 3
+Rarity Unique
+Class "Body Armours"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 1 Brown Hexagon
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
 	DisableDropSound True
 
-Show 
-Class "Currency"
-BaseType "Gold"
-	SetFontSize 30
-	SetTextColor 180 180 180 255
-	SetBorderColor 20 0 40 255
-	SetBackgroundColor 20 0 40 180
-	MinimapIcon 2 Grey Cross
+Show
+Sockets >= 2
+Rarity Unique
+Class "Boots" "Gloves" "Helmets"
+	SetFontSize 35
+	SetTextColor 105 105 105 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayEffect Brown
+	MinimapIcon 1 Brown Hexagon
+	CustomAlertSound "4FavouriteOutcome1.mp3" 283
+
+##--------------------------------------------------------------[Early League]--------------------------------------------------------------
+
+#-------------------------------Catch All-------------------------------
+
+#Show
+#Rarity Unique
+#BaseType 
+#SetFontSize 35
+#	SetTextColor 188 96 37 255
+#	SetBorderColor 188 96 37 255
+#	SetBackgroundColor 53 13 13 255
+#	PlayAlertSound 3 300
+#	PlayEffect Brown 
+#	MinimapIcon 1 Brown Star
+#	CustomAlertSound "1YesMIne.mp3" 283
+
+##-------------------------------Multi base-------------------------------	
+
+Show
+Rarity Unique
+BaseType "Amethyst Ring" "Bloodstone Amulet" "Gold Ring" "Jade Amulet" "Lazuli Ring" "Pearl Ring" "Sapphire Ring"
+	SetFontSize 35
+	SetTextColor 53 13 13 255
+	SetBorderColor 53 13 13 255
+	SetBackgroundColor 188 96 37 255
+	PlayEffect Brown
+	MinimapIcon 1 Brown Diamond
+	CustomAlertSound "2Multibase uniques.mp3" 283
 	DisableDropSound True
 
-#-------------------------------Catch All Currency-------------------------------
+Show
+Rarity Unique
+BaseType "Torment Club"
+	SetFontSize 35
+	SetTextColor 53 13 13 255
+	SetBorderColor 53 13 13 255
+	SetBackgroundColor 188 96 37 255
+	PlayEffect Brown
+	MinimapIcon 1 Brown Kite
+	CustomAlertSound "2Multibase uniques.mp3" 283
+	DisableDropSound True
 
-Show 
-Class "Currency"
-	MinimapIcon 2 Grey Circle
+
+##-------------------------------Corrupted And Enchanted-------------------------------	
+
+Show
+Rarity Unique
+Class "Amulets" "Belts" "Rings" "Body Armours" "Boots" "Gloves" "Helmets" "Bows"  "Crossbows" "Bucklers""Foci" "One Hand Maces" "Quarterstaves" "Quivers" "Sceptres" "Shields" "Spears" "Staves" "Talismans" "Two Hand Maces" "Wands"
+AnyEnchantment True
+Corrupted True
+	SetTextColor 165 0 0 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+	CustomAlertSound "4ExoticGifts.mp3" 283
+
+##-------------------------------Boss Drops-------------------------------	 
+
+Show
+Rarity Unique
+BaseType "Abyssal Signet" "Cinched Boots" "Threaded Shoes" "Closed Helm" "Explorer Armour" "Fine Belt" "Grand Visage" "Lapis Amulet" "Moulded Mitts" "Omen Crest Shield" "Penetrating Quiver" "Perching Staff" "Pronged Spear" "Chiming Staff" "Ravenous Staff" "Revered Vestments" "Silk Robe" "Solar Amulet" "Spiritbone Crown" "Ultimate Life Flask" "Ultimate Mana Flask" "Venerable Defender" "Visceral Quiver" "Warding Quarterstaff" "Wide Belt" "Wyrm Quarterstaff"
+SetFontSize 35
+	SetTextColor 188 96 37 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 53 13 13 204
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+	CustomAlertSound "2Victorygift.mp3" 283
+
+###--------------------------------------------------------------[T3]--------------------------------------------------------------
+
+
+#-------------------------------Catch T3-------------------------------
+
+Show
+Rarity Unique
+BaseType "Amethyst Charm" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Antidote Charm" "Antler Focus" "Azure Amulet" "Blacksteel Tower Shield" "Bolstered Mitts" "Breach Tablet" "Burnished Gauntlets" "Coffer Relic" "Corsair Cap" "Corvus Mantle" "Crimson Amulet" "Crude Bow" "Death Mask" "Delirium Tablet" "Desolate Crossbow" "Double Belt" "Dousing Charm" "Emerald Ring" "Enlightened Robe" "Face Mask" "Fanatic Bow" "Felt Cap" "Forked Spear" "Furtive Wraps" "Gargantuan Life Flask" "Gilded Vestments" "Gold Amulet" "Gold Circlet" "Grounding Charm" "Havoc Raiment" "Heavy Bow" "Helix Spear" "Heraldric Tower Shield" "Heroic Armour" "Iron Greaves" "Jewelled Gloves" "Lattice Sandals" "Leaden Greathammer" "Linen Belt" "Long Belt" "Lunar Amulet" "Magus Tiara" "Mail Belt" "Marching Mace" "Martyr Crown" "Ornate Belt" "Overseer Tablet" "Pauascale Gloves" "Pelage Targe" "Plate Belt" "Plated Mace" "Plated Vestments" "Prismatic Ring" "Rope Cuffs" "Ruby Charm" "Sacral Quiver" "Sacrificial Mantle" "Sapphire Charm" "Scale Mail" "Seal Relic" "Secured Leggings" "Shaman Mantle" "Smuggler Coat" "Solid Mask" "Spiked Club" "Spined Bracers" "Spired Greathelm" "Staunching Charm" "Stocky Mitts" "Stone Greaves" "Stone Tower Shield" "Tapestry Relic" "Tattered Robe" "Tempered Mitts" "Tenebrous Crown" "Topaz Charm" "Topaz Ring" "Torn Gloves" "Totemic Greatclub" "Trimmed Greaves" "Utility Wraps" "Vaal Cuirass" "Velvet Cap" "Vermeil Circlet" "Viper Cap" "Voodoo Focus" "Winged Spear" "Wrapped Greathelm" "Wrapped Sandals"
+SetFontSize 35
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 3 300
+	PlayEffect Brown 
+	MinimapIcon 1 Brown Star
+	CustomAlertSound "2CollectAnother.mp3" 283
+
+###--------------------------------------------------------------[T4]--------------------------------------------------------------
+
+#-------------------------------Catch T4-------------------------------
+
+Show
+Rarity Unique
+BaseType "Acrid Wand" "Aged Cuffs" "Amber Amulet" "Ancient Mail" "Ancient Visor" "Artillery Bow" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Barricade Tower Shield" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Bronze Greaves" "Chain Mail" "Changeling Talisman" "Chiming Staff" "Cleric Vestments" "Cloaked Mail" "Covered Sabatons" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Doubled Gauntlets" "Dualstring Bow" "Dyad Crossbow" "Effigial Tower Shield" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Engraved Focus" "Execratus Hammer" "Exquisite Vest" "Familial Talisman" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felled Greatclub" "Fierce Greathelm" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Full Plate" "Fur Plate" "Gauze Wraps" "Gelid Staff" "Goldcast Cuffs" "Gothic Quarterstaff" "Guarded Helm" "Hardwood Spear" "Hardwood Targe" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Iron Ring" "Ironhead Spear" "Jade Tiara" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Knight Armour" "Lace Hood" "Laced Boots" "Lamellar Mail" "Layered Gauntlets" "Leather Buckler" "Leather Vest" "Leatherbound Hood" "Linen Wraps" "Lizardscale Boots" "Long Quarterstaff" "Lumbering Talisman" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Raiment" "Pointed Maul" "Pyrophyte Staff" "Quilted Vest" "Raider Plate" "Rampart Tower Shield" "Rattling Sceptre" "Rawhide Belt" "Recurve Bow" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Riveted Mitts" "Rogue Armour" "Rough Greaves" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Scalper's Jacket" "Scout's Vest" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shielded Helm" "Shrouded Vest" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Smithing Hammer" "Soldier Greathelm" "Sombre Gloves" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Steelpoint Quarterstaff" "Steeltoe Boots" "Stitched Gloves" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Temple Maul" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Vaal Tower Shield" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Vicious Talisman" "Visored Helm" "Volatile Wand" "Voltaic Staff" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Quarterstaff" "Zealot Bow"
+SetFontSize 30
+	SetTextColor 175 96 37 255
+	PlayAlertSound 3 300
+	PlayEffect Brown 
+	MinimapIcon 2 Brown Star
+	CustomAlertSound "1Satisfactory.mp3" 283
+
+###--------------------------------------------------------------[Unknown Uniques]--------------------------------------------------------------
+
+Show
+Rarity Unique
+SetFontSize 30
+	SetTextColor 188 37 37 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 53 13 13 150
+	PlayAlertSound 3 300
+	PlayEffect Red
+	MinimapIcon 2 Brown Star
+
+####---------------------------------------------------------------------------------------------League Specific---------------------------------------------------------------------------------------------
+
+###--------------------------------------------------------------Abyss--------------------------------------------------------------
+
+##--------------------------------------------------------------Invitation--------------------------------------------------------------
+
+Show
+BaseType "Kulemak's Invitation"
 	SetFontSize 40
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 0 Green Square
+	DisableDropSound True
+	CustomAlertSound "4ThereWillBeDeath.mp3" 283
 
-###---------------------------------------------------------------------------------------------Atlas Specific---------------------------------------------------------------------------------------------
+##--------------------------------------------------------------Gazes--------------------------------------------------------------
+
+#Show
+#BaseType "Ulaman's Gaze" "Kurgal's Gaze" "Tecrod's Gaze" "Amanamu's Gaze"
+#	SetFontSize 40
+#	SetTextColor 91 201 29
+#	SetBorderColor 91 201 29
+#	SetBackgroundColor 255 255 255 255
+#	PlayEffect Green
+#	MinimapIcon 1 Green Pentagon
+#	DisableDropSound True
+#	CustomAlertSound "2OhMagnificent.mp3" 283
+
+Show
+BaseType "Tecrod's Gaze" "Amanamu's Gaze" "Kurgal's Gaze"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Pentagon
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+Show
+BaseType "Ulaman's Gaze" "Kurgal's Gaze" "Tecrod's Gaze" "Amanamu's Gaze"
+	SetFontSize 30
+	SetTextColor 91 201 29
+	PlayEffect Green
+	MinimapIcon 2 Green Pentagon
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+##--------------------------------------------------------------Crafting Curency--------------------------------------------------------------
+
+#-------------------------------Jawbones------------------------------
+
+Show
+Class "Currency"
+BaseType "Ancient Jawbone"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+Show
+Class "Currency"
+BaseType "Preserved Jawbone"
+	SetFontSize 30
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+Class "Currency"
+AreaLevel <= 64
+BaseType "Gnawed Jawbone"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	PlayEffect Green
+	MinimapIcon 2 Green Circle
+	DisableDropSound True
+
+Hide
+Class "Currency"
+BaseType "Jawbone"
+
+#-------------------------------Ribs------------------------------
+
+Show
+Class "Currency"
+BaseType "Ancient Rib"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+Show
+Class "Currency"
+BaseType "Preserved Rib"
+	SetFontSize 30
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+Class "Currency"
+AreaLevel <= 64
+BaseType "Gnawed Rib"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	PlayEffect Green
+	MinimapIcon 2 Green Circle
+	DisableDropSound True
+
+Hide
+Class "Currency"
+BaseType "Rib"
+
+#-------------------------------Collarbone------------------------------
+
+Show
+Class "Currency"
+BaseType "Ancient Collarbone" "Altered Collarbone"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+Show
+Class "Currency"
+BaseType "Preserved Collarbone"
+	SetFontSize 30
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+Class "Currency"
+AreaLevel <= 64
+BaseType "Gnawed Collarbone"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	PlayEffect Green
+	MinimapIcon 2 Green Circle
+	DisableDropSound True
+
+Hide
+Class "Currency"
+BaseType "Collarbone"
+
+#-------------------------------Cranium------------------------------
+
+Show
+Class "Currency"
+BaseType "Preserved Cranium"
+	SetFontSize 30
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+#-------------------------------Vertebrae------------------------------
+
+Show
+Class "Currency"
+BaseType "Preserved Vertebrae"
+	SetFontSize 30
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+##--------------------------------------------------------------Omens--------------------------------------------------------------
+
+Show
+BaseType "Omen of Abyssal Echoes" "Omen of the Sovereign" "Omen of the Liege" "Omen of the Blackblooded" "Omen of Putrefaction" "Omen of Light" "Omen of Sinistral Necromancy" "Omen of Dextral Necromancy"
+	SetFontSize 35
+	SetTextColor 91 201 29
+	SetBorderColor 91 201 29
+	SetBackgroundColor 23 71 23 225
+	PlayEffect Green
+	MinimapIcon 1 Green Circle
+	DisableDropSound True
+	CustomAlertSound "4.mp3" 283
+
+###--------------------------------------------------------------Ritual----------------------------------------------------------------
+
+##--------------------------------------------------------------Invitation--------------------------------------------------------------
+
+Show
+BaseType "An Audience with the King" "Call of the shadows"
+	SetFontSize 45
+	SetTextColor 255 207 255
+	SetBorderColor 255 207 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Red
+	MinimapIcon 0 Pink Square
+	DisableDropSound True
+	CustomAlertSound "4ThereWillBeDeath.mp3" 283
+
+Show
+BaseType "Head of the King"
+	SetFontSize 40
+	SetTextColor 255 207 255
+	SetBorderColor 255 207 255
+	SetBackgroundColor 107 39 107 225
+	PlayEffect Red
+	MinimapIcon 1 Pink Square
+	DisableDropSound True
+	CustomAlertSound "3Oh amazing.mp3" 283
+
+##--------------------------------------------------------------Ritual Special--------------------------------------------------------------
+
+Show
+BaseType "Sacred Bloom"
+	SetFontSize 40
+	SetTextColor 255 207 255
+	SetBorderColor 255 207 255
+	SetBackgroundColor 107 39 107 225
+	PlayEffect Red
+	MinimapIcon 0 Pink Square
+	DisableDropSound True
+	CustomAlertSound "3Oh amazing.mp3" 283
+
+##--------------------------------------------------------------Omens--------------------------------------------------------------
+
+Show
+BaseType "Omen of Whittling" "Omen of Sinistral Erasure" "Omen of Dextral Erasure" "Omen of Sinistral Annulment" "Omen of Dextral Annulment" "Omen of Sanctification" "Omen of Chance" "Omen of the Blessed" "Omen of Secret Compartments" 
+	SetTextColor 255 207 255
+	SetBorderColor 255 207 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Red
+	MinimapIcon 1 Pink Circle
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+Show
+BaseType "Omen of the Ancients" "Omen of Dextral Crystallisation" "Omen of Sinistral Crystallisation" "Omen of Greater Exaltation" "Omen of Reinforcements"
+	SetTextColor 107 39 107 255
+	SetBorderColor 107 39 107 255
+	SetBackgroundColor 255 207 255
+	PlayEffect Red
+	MinimapIcon 1 Pink Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+BaseType "Omen of Amelioration" "Omen of Sinistral Exaltation" "Omen of Dextral Exaltation" "Omen of Catalysing Exaltation" "Omen of the Hunt" 
+	SetFontSize 35
+	SetTextColor 255 207 255
+	SetBorderColor 255 207 255
+	SetBackgroundColor 107 39 107 225
+	PlayEffect Red
+	MinimapIcon 1 Pink Circle
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+	
+Show
+BaseType "Omen of Gambling" "Omen of Refreshment" "Omen of Resurgence" "Omen of Bartering" "Omen of Answered Prayers"
+	SetFontSize 30
+	SetTextColor 255 207 255
+	PlayEffect Red
+	MinimapIcon 2 Pink Circle
+
+Show
+Class "Omen"
+	SetFontSize 45
+	SetTextColor 255 207 255
+	SetBorderColor 255 207 255
+	SetBackgroundColor 107 39 107 225
+	PlayEffect Red
+	MinimapIcon 2 Pink Circle
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+###--------------------------------------------------------------Delirium--------------------------------------------------------------
+
+##--------------------------------------------------------------Invitation--------------------------------------------------------------
+
+Show
+Class "Stackable Currency"
+BaseType "Simulacrum Splinter" 
+	SetFontSize 35
+	SetTextColor 200 200 200 255
+	PlayEffect Grey
+	MinimapIcon 1 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+BaseType "Raven's Reflection"
+	SetFontSize 45
+	SetTextColor 200 200 200 255
+	SetBorderColor 200 200 200 255
+	SetBackgroundColor 255 255 225
+	PlayEffect Grey
+	MinimapIcon 0 Grey Square
+	DisableDropSound True
+	CustomAlertSound "4ThereWillBeDeath.mp3" 283
+
+Show
+BaseType "Simulacrum"
+	SetFontSize 40
+	SetTextColor 200 200 200 255
+	SetBorderColor 200 200 200 255
+	SetBackgroundColor 80 80 80 225
+	PlayEffect Grey
+	MinimapIcon 1 Grey Square
+	DisableDropSound True
+	CustomAlertSound "3Oh amazing.mp3" 283
+
+##--------------------------------------------------------------Socketable--------------------------------------------------------------
+
+Show
+BaseType "Raven-Touched Shard"
+	SetFontSize 35
+	SetTextColor 200 200 200 255
+	SetBorderColor 200 200 200 255
+	SetBackgroundColor 80 80 80 225
+	PlayEffect Grey
+	MinimapIcon 1 Grey Pentagon
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+##--------------------------------------------------------------Liquid--------------------------------------------------------------
+
+#-------------------------------T1-------------------------------
+
+Show 
+Class "Stackable Currency"
+BaseType "Ancient Potent Liquid Contempt" "Concentrated Liquid Isolation" "Potent Liquid Contempt" "Potent Liquid Ferocity"
+	SetFontSize 40
+	SetTextColor 200 200 200 255
+	SetBorderColor 200 200 200 255
+	SetBackgroundColor 255 255 255 225
+	PlayEffect Grey
+	MinimapIcon 0 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+#-------------------------------T2-------------------------------
+
+Show
+Class "Stackable Currency"
+BaseType "Ancient Potent Liquid Melancholy" "Concentrated Liquid Fear" "Concentrated Liquid Suffering"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 200 200 200 225
+	PlayEffect Grey
+	MinimapIcon 1 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+
+#-------------------------------T3-------------------------------
+
+Show
+Class "Stackable Currency"
+BaseType "Ancient Concentrated Liquid Fear" "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Liquid Despair" "Liquid Disgust" "Liquid Envy" "Liquid Paranoia" "Potent Liquid Melancholy" "Ancient Liquid Disgust" "Ancient Liquid Envy"
+	SetFontSize 35
+	SetTextColor 200 200 200 255
+	SetBorderColor 200 200 200 255
+	SetBackgroundColor 80 80 80 225
+	PlayEffect Grey
+	MinimapIcon 1 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+
+#-------------------------------T4-------------------------------
+
+Show
+Class "Stackable Currency"
+BaseType "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Paranoia" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire"
+	SetFontSize 30
+	SetTextColor 200 200 200 255
+	PlayEffect Grey
+	MinimapIcon 2 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+#-------------------------------Catch All-------------------------------
+
+Show
+BaseType "Liquid" 
+	SetFontSize 30
+	SetTextColor 200 200 200 255
+	PlayEffect Grey
+	MinimapIcon 2 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+###--------------------------------------------------------------Breach--------------------------------------------------------------
+
+##--------------------------------------------------------------Invitation--------------------------------------------------------------
+
+Show
+BaseType "Breach Splinter"
+	SetFontSize 35
+	SetTextColor 186 0 186
+	PlayEffect Purple
+	MinimapIcon 2 Purple Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+BaseType "Breachstone"
+	SetFontSize 40
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 49 0 49
+	PlayEffect Purple
+	MinimapIcon 1 Purple Square
+	DisableDropSound True
+	CustomAlertSound "3Oh amazing.mp3" 283
+
+Show
+BaseType "Breachlord Sac"
+	SetFontSize 45
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 255 255 255
+	PlayEffect Purple
+	MinimapIcon 0 Purple Square
+	DisableDropSound True	
+	CustomAlertSound "4ThereWillBeDeath.mp3" 283 
+
+
+##--------------------------------------------------------------Breach Rings--------------------------------------------------------------
+
+
+Show
+BaseType "Breach Ring"
+ItemLevel > 81
+	SetFontSize 30
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 49 0 49
+	PlayEffect Purple
+	MinimapIcon 1 Purple Diamond
+	CustomAlertSound "2.mp3" 283 
+
+Show
+BaseType "Breach Ring"
+	SetFontSize 30
+	SetTextColor 186 0 186
+	PlayEffect Purple
+	MinimapIcon 1 Purple Diamond
+	CustomAlertSound "1.mp3" 283 
+
+
+##--------------------------------------------------------------Wombgift--------------------------------------------------------------
+
+Show
+BaseType "Lavish Wombgift" "Revelatory Wombgift"
+	SetFontSize 30
+	SetTextColor 49 0 49
+	SetBorderColor 49 0 49
+	SetBackgroundColor 186 0 186 
+	PlayEffect Purple
+	MinimapIcon 1 Purple Circle
+	DisableDropSound True
+	CustomAlertSound "1Good.mp3" 283
+
+Show
+BaseType "Banded Wombgift" "Lavish Wombgift" "Ornate Wombgift" "Signet Wombgift" 
+	SetFontSize 30
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 49 0 49
+	PlayEffect Purple
+	MinimapIcon 1 Purple Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+BaseType "Wombgift"
+	SetFontSize 30
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 49 0 49
+	PlayEffect Purple
+	MinimapIcon 1 Purple Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+##--------------------------------------------------------------Catalysts--------------------------------------------------------------
+
+
+Show
+Class "Stackable Currency"
+BaseType "Refined Carapace Catalyst" "Refined Necrotic Catalyst" "Refined Sibilant Catalyst"
+	SetFontSize 45
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Purple
+	MinimapIcon 0 Purple Circle
+	CustomAlertSound "3Oh amazing.mp3" 283
+
+Show
+Class "Stackable Currency"
+BaseType "Carapace Catalyst" "Esh's Catalyst" "Necrotic Catalyst" "Neural Catalyst" "Reaver Catalyst" "Refined Adaptive Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Neural Catalyst" "Refined Reaver Catalyst" "Refined Tul's Catalyst" "Refined Uul-Netol's Catalyst" "Sibilant Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
+	SetFontSize 40
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 49 0 49
+	PlayEffect Purple
+	MinimapIcon 1 Purple Circle
+	CustomAlertSound "2OhMagnificent.mp3" 283
+
+Show 
+Class "Stackable Currency"
+BaseType "Adaptive Catalyst" "Chayula's Catalyst" "Flesh Catalyst" "Refined Flesh Catalyst" "Refined Skittering Catalyst" "Refined Xoph's Catalyst" "Skittering Catalyst" "Uul-Netol's Catalyst"
+	SetFontSize 35
+	SetTextColor 186 0 186
+	PlayEffect Purple
+	MinimapIcon 2 Purple Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+
+
+Show
+BaseType "Catalyst"
+	SetFontSize 30
+	SetTextColor 186 0 186
+	SetBorderColor 186 0 186
+	SetBackgroundColor 49 0 49
+	PlayEffect Purple
+	MinimapIcon 2 Purple Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+###--------------------------------------------------------------Expedition--------------------------------------------------------------
+
+##--------------------------------------------------------------Fluxes--------------------------------------------------------------
+
+Show
+BaseType "Perfect Flux"
+	SetFontSize 40
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Kite
+	DisableDropSound True
+	CustomAlertSound "3Ahh_fascinating.mp3" 283
+
+Show
+BaseType "Crackling Flux" "Blazing Flux" "Chilling Flux" "Void Flux" "Perfect Flux"
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Kite
+	DisableDropSound True
+	CustomAlertSound "3Oh amazing.mp3" 283
+
+Show
+BaseType "Thaumaturgic Flux"
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Kite
+	DisableDropSound True
+	CustomAlertSound "3.mp3" 283
+
+##--------------------------------------------------------------Logbooks & Expeditions--------------------------------------------------------------
+
+Show
+BaseType "Logbook" "The Triskelion Reforged" "Shattered Triskelion"
+	SetFontSize 40
+	SetTextColor 141 172 244 255
+	SetBorderColor 141 172 244 255
+	SetBackgroundColor 43 69 128 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Square
+	DisableDropSound True
+	CustomAlertSound "4.mp3" 283
+
+##--------------------------------------------------------------Sagas--------------------------------------------------------------
+
+Show
+BaseType "Aldur's Saga" 
+	SetFontSize 45
+	SetTextColor 141 172 244
+	SetBorderColor 141 172 244
+	SetBackgroundColor 255 255 255
+	PlayEffect Blue
+	MinimapIcon 0 Blue Circle
+	DisableDropSound True
+	CustomAlertSound "4.mp3" 283
+
+Show
+BaseType "Uhtred's Saga"
+	SetFontSize 40
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 255 255 255
+	PlayEffect Blue
+	MinimapIcon 1 Blue Circle
+	DisableDropSound True
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+BaseType "Vorana's Saga" "Olroth's Saga" "Medved's Saga" 
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayEffect Blue
+	MinimapIcon 1 Blue Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+##--------------------------------------------------------------Verisium & Crests--------------------------------------------------------------
+
+Show
+BaseType "Exceptional Verisium" "Liquid Verisium"
+	SetFontSize 25
+	SetTextColor  141 172 244 255
+	SetBorderColor  141 172 244 255
+	SetBackgroundColor 43 69 128 255
+	PlayEffect Blue
+	MinimapIcon 2 Blue Cross
+
+Show
+BaseType "Verisium" 
+	SetFontSize 25
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayEffect Blue
+	MinimapIcon 2 Blue Cross
+
+Show
+BaseType "Olroth's Crest of the Sun" "Vorana's Crest of the Scythe" "Medved's Crest of the Circle" "Uhtred's Crest of the Chalice"
+	SetFontSize 30
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayEffect Blue
+	MinimapIcon 2 Blue Cross
+
+##--------------------------------------------------------------Alloys--------------------------------------------------------------
+
+Show
+BaseType "Runic Alloy" "Adaptive Alloy" "Protective Alloy" "Expansive Alloy" "Swift Alloy" "Cyclonic Alloy" "Prismatic Alloy" "Mystic Alloy" "Sovereign Alloy" "Celestial Alloy" "Transcendent Alloy" "The Runebinder's Alloy" "The Runefather's Alloy"
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayEffect Blue
+	MinimapIcon 1 Blue Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+BaseType "Alloy"
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayEffect Blue
+	MinimapIcon 1 Blue Circle
+
+##--------------------------------------------------------------Ore--------------------------------------------------------------
+
+Show
+BaseType "Revered Starlit Ore" "Venerable Starlit Ore" "Veridical Starlit Ore" "Warding Starlit Ore"
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	SetBorderColor 43 69 128 255
+	SetBackgroundColor 141 172 244 255
+	PlayEffect Blue
+	MinimapIcon 2 Blue Cross
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show
+BaseType "Starlit Ore"
+	SetFontSize 35
+	SetTextColor 43 69 128 255
+	PlayEffect Blue
+	MinimapIcon 2 Blue Cross
+
+###--------------------------------------------------------------Atziri's Temple--------------------------------------------------------------
+
+##--------------------------------------------------------------Special Currency--------------------------------------------------------------
+
+Show 
+Class "Incubators" "Stackable Currency"
+BaseType "Architect's Orb" "Crystallised Corruption" "Core Destabiliser" "Ancient Infuser" "Vaal Cultivation Orb" "Yaomac's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Kamasa's Orb of Sacrifice" "Vaal Armourer's Infuser"  "Vaal Blacksmith's Infuser" "Vaal Catalysing Infuser" "Orb of Extraction"
+	SetTextColor 160 37 30 255
+	SetBorderColor 160 37 30 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Red
+	MinimapIcon 1 Red Circle
+	CustomAlertSound "4.mp3" 283
+
+Show 
+Class "Incubators" "Stackable Currency"
+BaseType "Yugul's Orb of Sacrifice" "Vaal Siphoner" "Vaal Arcanist's Infuser" 
+	SetTextColor 160 37 30 255
+	SetBorderColor 160 37 30 255
+	SetBackgroundColor 255 100 91
+	PlayEffect Red
+	MinimapIcon 1 Red Circle
+	CustomAlertSound "2.mp3" 283
+
+##--------------------------------------------------------------Socketables--------------------------------------------------------------
+
+Show 
+BaseType "Guatelitzi's Thesis" "Jiquani's Thesis" "Quipolatl's Thesis"
+	SetTextColor 160 37 30 255
+	SetBorderColor 160 37 30 255
+	SetBackgroundColor 255 255 255 255
+	PlayEffect Red
+	MinimapIcon 1 Red Pentagon
+	CustomAlertSound "4.mp3" 283
+
+Show 
+BaseType "Citaqualotl's Thesis"
+	SetTextColor 160 37 30 255
+	SetBorderColor 160 37 30 255
+	SetBackgroundColor 255 100 91
+	PlayEffect Red
+	MinimapIcon 1 Red Pentagon
+	CustomAlertSound "2.mp3" 283
+
+###--------------------------------------------------------------Essences--------------------------------------------------------------
+
+Show 
+BaseType "Essence of Hysteria" "Essence of Delirium" "Essence of Horror" "Essence of Insanity" "Essence of the Abyss" "Essence of the Breach"
+	SetFontSize 45
+	SetTextColor 70 181 175 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show 
+BaseType "Perfect Essence" 
+	SetFontSize 40
+	SetTextColor 70 181 175 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show 
+BaseType "Greater Essence" 
+	SetFontSize 35
+	SetTextColor 70 181 175 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show 
+BaseType "Essence" 
+	SetFontSize 30
+	SetTextColor 70 181 175 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Circle
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+####---------------------------------------------------------------------------------------------Trial Specific---------------------------------------------------------------------------------------------
+
+##--------------------------------------------------------------Ultimatum Trial--------------------------------------------------------------
+
+#-------------------------------Fragments-------------------------------
+
+Show 
+BaseType "Cowardly Fate" "Deadly Fate" "Victorious Fate"
+	SetFontSize 35
+	SetTextColor 160 37 30 255
+	SetBorderColor 160 37 30 255
+	SetBackgroundColor 255 255 255
+	PlayEffect Red
+	MinimapIcon 0 Red Square
+	CustomAlertSound "4ThereWillBeDeath.mp3" 283
+
+#-------------------------------Inscribed Ultimatum-------------------------------
+
+Show 
+Rarity Magic Rare Unique
+BaseType "Inscribed Ultimatum" 
+	SetFontSize 35
+	SetTextColor 160 37 30 255
+	PlayEffect Red
+	MinimapIcon 1 Red Star
+	CustomAlertSound "2.mp3" 283
+
+Show 
+ItemLevel >= 80
+BaseType "Inscribed Ultimatum" 
+	SetFontSize 35
+	SetTextColor 160 37 30 255
+	PlayEffect Red
+	MinimapIcon 1 Red Star
+	CustomAlertSound "2.mp3" 283
+
+Show 
+BaseType "Inscribed Ultimatum" 
+	SetFontSize 30
+	SetTextColor 160 37 30 255
+
+##--------------------------------------------------------------Sekhema Trial--------------------------------------------------------------
+
+#-------------------------------Djin-------------------------------
+
+Show 
+BaseType "Test of Cunning Barya" "Test of Strength Barya" "Test of Time Barya" "Test of Will Barya"
+	SetFontSize 35
+	SetTextColor 186 102 42 255
+	SetBorderColor 69 29 0
+	PlayEffect Brown
+	MinimapIcon 2 Brown Star
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show 
+BaseType "Djinn"
+ItemLevel >= 80
+	SetFontSize 35
+	SetTextColor 186 102 42 255
+	SetBorderColor 69 29 0
+	PlayEffect Brown
+	MinimapIcon 2 Brown Star
+	DisableDropSound True
+	CustomAlertSound "2.mp3" 283
+
+Show 
+BaseType "Djinn" 
+ItemLevel > 59
+ItemLevel < 80
+	SetFontSize 30
+	SetTextColor 186 102 42 255
+	MinimapIcon 2 Brown Star
+
+Show 
+BaseType "Djinn" 
+ItemLevel > 44
+ItemLevel < 60
+	SetFontSize 25
+	SetTextColor 186 102 42 255
+	DisableDropSound True
+
+Show 
+BaseType "Djinn"
+AreaLevel > 1
+AreaLevel < 25
+	SetFontSize 35
+	SetTextColor 186 102 42 255
+
+Hide
+BaseType "Djinn" 
+
+#-------------------------------Relic-------------------------------
+
+Show 
+BaseType "Relic" 
+	SetFontSize 30
+	SetTextColor 186 102 42 255
+	PlayAlertSound 2 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+#-------------------------------Keys-------------------------------
+
+Show 
+BaseType "Gold Key" 
+	SetFontSize 35
+	SetTextColor 161 158 169 255
+	PlayAlertSound 2 300
+	PlayEffect Yellow
+	MinimapIcon 2 Yellow Star
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+Show 
+BaseType "Silver Key"
+	SetFontSize 35
+	SetTextColor 161 158 169 255
+	PlayAlertSound 2 300
+	PlayEffect Grey
+	MinimapIcon 2 White Star
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+Show 
+BaseType "Bronze Key" 
+	SetFontSize 35
+	SetTextColor 161 158 169 255
+	PlayAlertSound 2 300
+	PlayEffect Brown
+	MinimapIcon 2 Brown  Star
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+####---------------------------------------------------------------------------------------------Atlas Specific---------------------------------------------------------------------------------------------
 
 ##--------------------------------------------------------------Map Fragments----------------------------------------------------------------
+Show 
+BaseType "Origin Cradle" "Origin Spark" "Origin Core"
+	SetFontSize 40
+	SetTextColor 255 144 36 
+	PlayEffect Orange
+	MinimapIcon 0 Orange Square
+	CustomAlertSound "4ThereWillBeDeath.mp3" 283
+
+
 
 Show 
 Class "Map Fragments"
-	SetFontSize 40
+	SetFontSize 30
 	SetTextColor 255 255 255
 	PlayEffect Grey
-	MinimapIcon 0 Grey Diamond
-	DisableDropSound True
+	MinimapIcon 0 White Square
 
 ##--------------------------------------------------------------Waystones (Maps)--------------------------------------------------------------
-
-#-------------------------------High Tier-------------------------------
-
-Show 
-Class "Waystones"
-BaseType "Waystone (Tier 10)" "Waystone (Tier 11)" "Waystone (Tier 12)" "Waystone (Tier 13)" "Waystone (Tier 14)" "Waystone (Tier 15)" "Waystone (Tier 16)"
-	SetFontSize 40
-	SetTextColor 255 255 255
-	PlayEffect White
-	MinimapIcon 0 White Square
-	DisableDropSound True
-	CustomAlertSound "6map high t.mp3" 283
-
-#-------------------------------Low Tier-------------------------------
-
-Show 
-Class "Waystones"
-BaseType "Waystone (Tier 1)" "Waystone (Tier 2)" "Waystone (Tier 3)" "Waystone (Tier 4)" "Waystone (Tier 5)" "Waystone (Tier 6)" "Waystone (Tier 7)" "Waystone (Tier 8)" "Waystone (Tier 9)"
-	SetFontSize 40
-	SetTextColor 255 255 255
-	PlayEffect White
-	MinimapIcon 1 White Square
-	DisableDropSound True
-	CustomAlertSound "6map low t.mp3" 283
 
 #-------------------------------Catch All Waystones-------------------------------
 
 Show 
 Class "Waystones"
-	SetFontSize 40
-	SetTextColor 255 255 255
+	SetFontSize 35
 	PlayEffect White
-	MinimapIcon 2 White Square
+	MinimapIcon 2 Grey Square
 	DisableDropSound True
-	CustomAlertSound "6map low t.mp3" 283
+	CustomAlertSound "1.mp3" 283
 
-##--------------------------------------------------------------Precursor Tablets--------------------------------------------------------------
+##--------------------------------------------------------------Tablets--------------------------------------------------------------
 
-#-------------------------------Boss Tablets-------------------------------
+#-------------------------------Boss-------------------------------
 
 Show 
-BaseType "Overseer Precursor Tablet" 
-	SetFontSize 40
+BaseType "Overseer Tablet" 
+	SetFontSize 35
 	SetTextColor 253 212 96 255
 	PlayAlertSound 2 300
 	PlayEffect Yellow
-	MinimapIcon 1 Yellow Square
+	MinimapIcon 2 Yellow Square
 	CustomAlertSound "2.mp3" 283
 
-#-------------------------------Delirium Tablets-------------------------------
+#-------------------------------Delirium-------------------------------
 
 Show 
-BaseType "Delirium Precursor Tablet" 
-	SetFontSize 40
+BaseType "Delirium Tablet" 
+	SetFontSize 35
 	SetTextColor 200 200 200 255
 	PlayAlertSound 2 300
 	PlayEffect Grey
-	MinimapIcon 1 Grey Square
+	MinimapIcon 2 Grey Square
 	CustomAlertSound "2.mp3" 283
 
-#-------------------------------Expedition Tablets-------------------------------
+#-------------------------------Expedition-------------------------------
 
 Show 
-BaseType "Expedition Precursor Tablet" 
-	SetFontSize 40
+BaseType "Expedition Tablet" 
+	SetFontSize 35
 	SetTextColor 43 69 128 255
 	PlayAlertSound 2 300
 	PlayEffect Blue
-	MinimapIcon 1 Blue Square
+	MinimapIcon 2 Blue Square
 	CustomAlertSound "2.mp3" 283
 
-#-------------------------------Breach Tablets-------------------------------
+#-------------------------------Breach-------------------------------
 
 Show 
-BaseType "Breach Precursor Tablet" 
-	SetFontSize 40
-	SetTextColor 130 37 126 255
+BaseType "Breach Tablet" 
+	SetFontSize 35
+	SetTextColor 186 0 186 255
 	PlayAlertSound 2 300
 	PlayEffect Purple
-	MinimapIcon 1 Purple Square
+	MinimapIcon 2 Purple Square
 	CustomAlertSound "2.mp3" 283
 
-#-------------------------------Ritual Tablets-------------------------------
+#-------------------------------Ritual-------------------------------
 
 Show 
-BaseType "Ritual Precursor Tablet" 
-	SetFontSize 40
-	SetTextColor 205 0 0 255
+BaseType "Ritual Tablet" 
+	SetFontSize 35
+	SetTextColor 255 207 255
 	PlayAlertSound 2 300
-	PlayEffect Purple
-	MinimapIcon 1 Purple Square
+	PlayEffect Red
+	MinimapIcon 2 Purple Square
 	CustomAlertSound "2.mp3" 283
 
-#-------------------------------Iradiated Tablets-------------------------------
+#-------------------------------Abyss-------------------------------
 
 Show 
-BaseType "Precursor Tablet"
+BaseType "Abyss Tablet" 
+	SetFontSize 35
+	SetTextColor 91 201 29 255
+	PlayAlertSound 2 300
+	PlayEffect Green
+	MinimapIcon 2 Green Square
+	CustomAlertSound "2.mp3" 283
+
+#-------------------------------Temple-------------------------------
+
+Show 
+BaseType "Temple Tablet" 
+	SetFontSize 35
+	SetTextColor 160 37 30
+	PlayAlertSound 2 300
+	PlayEffect Red
+	MinimapIcon 2 Red Square
+	CustomAlertSound "2.mp3" 283
+
+#-------------------------------Irradiated Tablets-------------------------------
+
+Show 
+BaseType "Irradiated Tablet"
 	SetFontSize 40
 	SetTextColor 255 255 255 255
 	PlayAlertSound 2 300
@@ -754,130 +2454,4002 @@ BaseType "Tablet"
 	PlayAlertSound 2 300
 	PlayEffect White
 	MinimapIcon 2 White Square
+
+
+####---------------------------------------------------------------------------------------------Gear--------------------------------------------------------------
+
+###--------------------------------------------------------------Jewelry--------------------------------------------------------------
+
+##-------------------------------Rare-------------------------------
+
+Show
+Rarity Rare
+Class "Ring" "Amulet" "Belt"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Yellow Cross
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Rare
+Class "Ring" "Amulet" "Belt"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Yellow Cross
 	CustomAlertSound "2.mp3" 283
 
+Show 
+AreaLevel > 64
+Rarity Rare
+Class "Ring" "Amulet" "Belt"
+	SetFontSize 25
+	MinimapIcon 2 Yellow Diamond
 
-###---------------------------------------------------------------------------------------------Socketable---------------------------------------------------------------------------------------------
-
-Show
-Class "Socketable"
-BaseType "talisman"
-	SetFontSize 45
-	SetTextColor 255 207 255
-	PlayEffect Purple
-	MinimapIcon 1 Purple Pentagon
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
+##-------------------------------Magic-------------------------------
 
 Show
-Class "Socketable"
-BaseType "soul core"
-	SetFontSize 45
-	SetTextColor 160 37 30 255
-	PlayEffect Red
-	MinimapIcon 1 Red Pentagon
-	DisableDropSound True
-	CustomAlertSound "1.mp3" 283
+Rarity Magic
+Class "Ring" "Amulet" "Belt"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Blue Moon
+	CustomAlertSound "2Uh unusual.mp3" 283
 
 Show
-Class "Socketable"
-BaseType = "rune" 
-	SetFontSize 45
+Rarity Magic
+Class "Ring" "Amulet" "Belt"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Blue Moon
+	CustomAlertSound "2.mp3" 283
+
+Show
+AreaLevel > 64
+Rarity Magic
+Class "Ring" "Amulet" "Belt"
+	SetFontSize 30
+
+##-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Ring" "Amulet" "Belt"
+AreaLevel > 64
+ItemLevel > 81
+	SetFontSize 35
+	MinimapIcon 1 Grey Diamond
+
+Show
+Rarity Normal
+Class "Ring" "Amulet" "Belt"
+AreaLevel < 76
+AreaLevel > 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Diamond
+
+Hide
+Rarity Normal
+Class "Ring" "Amulet" "Belt"
+AreaLevel > 64
+	SetFontSize 30
+
+
+###--------------------------------------------------------------Melle Weapons--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+Class "Mace" "Quarter" "Spears" "Talisman"
+Quality > 20
+AreaLevel >  64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White Kite
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Class "Two Hand Maces" "Quarter" "Talisman"
+Sockets > 2
+AreaLevel >  64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+Show
+Class "One Hand Maces" "Spears"
+Sockets > 1
+AreaLevel >  64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+
+##-------------------------------Catch All Normal Magic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show
+Rarity Rare
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Yellow Kite
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Rare
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Yellow Kite
+	CustomAlertSound "2.mp3" 283
+
+Show 
+AreaLevel > 64
+Rarity Rare
+Class "Mace" "Quarter" "Spears" "Talisman"
+	SetFontSize 25
+    MinimapIcon 2 Yellow Kite
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Blue Kite
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Magic
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Blue Kite
+	CustomAlertSound "2.mp3" 283
+
+Show
+AreaLevel > 64
+Rarity Magic
+Class "Mace" "Quarter" "Spears" "Talisman"
+	SetFontSize 25
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel > 64
+ItemLevel > 81
+	SetFontSize 35
+	MinimapIcon 1 Grey Kite
+
+Show
+Rarity Normal
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel < 76
+AreaLevel > 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Kite
+
+Hide
+Rarity Normal
+Class "Mace" "Quarter" "Spears" "Talisman"
+AreaLevel > 64
+	SetFontSize 25
+
+###--------------------------------------------------------------Caster Weapons--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+Quality > 20
+AreaLevel >  64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White Moon
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+Sockets > 1
+AreaLevel > 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Moon
+DisableDropSound True
+
+##-------------------------------Catch All Normal Nagic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Yellow Moon
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Yellow Moon
+	CustomAlertSound "2.mp3" 283
+
+Show 
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	SetFontSize 25
+	MinimapIcon 2 Yellow Moon
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Blue Moon
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Magic
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Blue Moon
+	CustomAlertSound "2.mp3" 283
+
+Show
+Rarity Magic
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	SetFontSize 25
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+ItemLevel > 81
+	SetFontSize 35
+	MinimapIcon 1 Grey Moon
+
+Show
+Rarity Normal
+Class "Staff" "Wand" "Sceptre"
+AreaLevel < 76
+AreaLevel > 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Moon
+
+Hide
+Rarity Normal
+Class "Staff" "Wand" "Sceptre"
+AreaLevel > 64
+	SetFontSize 25
+
+
+###--------------------------------------------------------------Ranged Weapons--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+Quality > 20
+AreaLevel > 64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White Cross
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+Sockets > 2
+AreaLevel > 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+##-------------------------------Catch All Normal Magic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Yellow Cross
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Yellow Cross
+	CustomAlertSound "2.mp3" 283
+
+Show 
+AreaLevel > 64
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 25
+	MinimapIcon 2 Yellow Cross
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Crossbow" "Quiver" "Bow"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Blue Cross
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Magic
+Class "Crossbow" "Quiver" "Bow"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Blue Cross
+	CustomAlertSound "2.mp3" 283
+
+Show
+AreaLevel > 64
+Rarity Magic
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 25
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Crossbow" "Quiver" "Bow"
+AreaLevel > 64
+ItemLevel > 81
+	SetFontSize 35
+	MinimapIcon 1 Grey Cross
+
+Show
+Rarity Normal
+Class "Crossbow" "Quiver" "Bow"
+AreaLevel < 76
+AreaLevel > 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Cross
+
+Hide
+AreaLevel > 64
+Rarity Normal
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 25
+
+
+###--------------------------------------------------------------Offhands--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+Class "Shields" "Foci" "Bucklers"
+Quality > 20
+AreaLevel > 64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White UpsideDownHouse
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Class "Shields" "Foci" "Bucklers"
+Sockets > 1
+AreaLevel > 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey UpsideDownHouse
+DisableDropSound True
+
+##-------------------------------Catch All Normal Nagic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+Rarity Rare
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Yellow UpsideDownHouse
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show 
+Rarity Rare
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Yellow UpsideDownHouse
+	CustomAlertSound "2.mp3" 283
+
+Show 
+Rarity Rare
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+	SetFontSize 25
+	MinimapIcon 2 Yellow UpsideDownHouse
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Blue UpsideDownHouse
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Magic
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Blue UpsideDownHouse
+	CustomAlertSound "2.mp3" 283
+
+Show
+Rarity Magic
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+	SetFontSize 25
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Shields" "Foci" "Bucklers"
+AreaLevel > 64
+ItemLevel > 81
+	SetFontSize 35
+	MinimapIcon 1 Grey UpsideDownHouse
+
+Show
+Rarity Normal
+Class "Shields" "Foci" "Bucklers"
+AreaLevel < 76
+AreaLevel > 64
+	SetFontSize 30
+	MinimapIcon 2 Grey UpsideDownHouse
+
+Hide
+AreaLevel > 64
+Rarity Normal
+Class "Shields" "Foci" "Bucklers"
+	SetFontSize 25
+
+###--------------------------------------------------------------Armour--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+Class "Body" "Helmet" "Boots" "Gloves"
+Quality > 20
+	SetFontSize 35
+	PlayEffect White
+	MinimapIcon 1 White Hexagon
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Class "Body"
+Sockets > 2
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Hexagon
+DisableDropSound True
+
+Show
+Class "Helmet" "Boots" "Gloves"
+Sockets > 1
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Hexagon
+DisableDropSound True
+
+##-------------------------------Catch All Normal Nagic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+Rarity Rare
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+UnidentifiedItemTier > 3
+	SetFontSize 30
+	MinimapIcon 1 Yellow Hexagon
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show 
+Rarity Rare
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Yellow Hexagon
+	CustomAlertSound "2.mp3" 283
+
+Show 
+Rarity Rare
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+	SetFontSize 25
+	MinimapIcon 2 Yellow Hexagon
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+	UnidentifiedItemTier > 3
+	SetFontSize 35
+	MinimapIcon 1 Blue Hexagon
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show
+Rarity Magic
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+	UnidentifiedItemTier > 1
+	SetFontSize 30
+	MinimapIcon 2 Blue Hexagon
+	CustomAlertSound "2.mp3" 283
+
+Show
+Rarity Magic
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+	SetFontSize 25
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+ItemLevel > 81
+	SetFontSize 35
+	MinimapIcon 1 Grey Hexagon
+
+Show
+Rarity Normal
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel < 76
+AreaLevel > 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Hexagon
+
+Hide
+Rarity Normal
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel > 64
+	SetFontSize 25
+
+
+###--------------------------------------------------------------Flasks--------------------------------------------------------------
+
+##-------------------------------Mana-------------------------------
+
+
+Show
+	Class "Mana Flasks"
+	ItemLevel > 82
+	MinimapIcon 1 Blue Raindrop
+	SetBorderColor 0 0 120
+
+Hide
+Class "Mana Flask"
+
+##-------------------------------Life-------------------------------
+
+
+Show
+	Class "Life Flasks"
+	ItemLevel > 82
+	MinimapIcon 1 Red Raindrop
+	SetBorderColor 120 0 0
+
+Hide
+	Class "Life Flasks"
+
+###--------------------------------------------------------------Charms--------------------------------------------------------------
+
+#-------------------------------Good Ones-------------------------------
+
+Show
+Class "Charms"
+AreaLevel > 64
+ItemLevel > 82
+	SetFontSize 40
+	SetBorderColor 100 100 100
+	MinimapIcon 1 White Raindrop
+
+Show
+Class "Charms"
+AreaLevel > 64
+ItemLevel > 81
+Quality > 18
+	SetFontSize 35
+	SetBorderColor 100 100 100
+	MinimapIcon 1 White Raindrop
+
+Show
+Class "Charms"
+BaseType "Amethyst Charm" "Antidote Charm" "Dousing Charm" "Golden Charm" "Grounding Charm" "Stone Charm" "Thawing Charm"
+AreaLevel > 64
+	SetFontSize 30
+	SetBorderColor 100 100 100
+
+
+####---------------------------------------------------------------------------------------------Socketable TO DO TO DO TO DO TO DO TO DO TO DOTO DO TO DO TO DO TO DO TO DO TO DO---------------------------------------------------------------------------------------------
+
+###--------------------------------------------------------------Basic Runes--------------------------------------------------------------
+
+#-------------------------------Damage and Resistances------------------------------
+
+Show
+Class "Augment"
+BaseType "Greater Iron Rune" "Iron Rune" "Lesser Iron Rune"
+AreaLevel <= 64
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 170 170 170 255
 	PlayEffect Grey
 	MinimapIcon 1 Grey Pentagon
 
-Show
-Class "Socketable"
-	SetFontSize 35
-	MinimapIcon 1 White Pentagon
+#-------------------------------Damage and Resistances------------------------------
 
-###---------------------------------------------------------------------------------------------GEMs---------------------------------------------------------------------------------------------
+Show
+Class "Augment"
+BaseType "Adept Rune" "Charging Rune" "Desert Rune" "Glacial Rune" "Greater Adept Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Iron Rune" "Lesser Adept Rune" "Lesser Charging Rune" "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Storm Rune" "Lesser Ward Rune" "Resolve Rune" "Robust Rune" "Storm Rune" "Ward Rune"
+AreaLevel <= 64
+	SetFontSize 35
+	SetTextColor 170 170 170 255
+	SetBorderColor 255 255 255 255
+	PlayEffect Grey
+	MinimapIcon 1 Grey Pentagon
+
+###--------------------------------------------------------------Endgame Runes--------------------------------------------------------------
+
+Show 
+Class "Augment"
+BaseType "Aldur's Legacy" "Astrid's Creativity" "Cadigan's Epiphany" "Farrul's Rune of the Chase" "Fox Idol"  "Masterwork Rune"  "Raven-Touched Shard" "Tecrod's Gaze" "Ulaman's Gaze"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red	Pentagon
+
+Show 
+Class "Augment"
+BaseType "Amanamu's Gaze" "Atmohua's Soul Core of Retreat" "Atziri's Soul Core of Vitality"  "Countess Seske's Rune of Archery" "Fenumus' Rune of Spinning" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Guatelitzi's Soul Core of Endurance" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Greust" "Idol of Ralakesh" "Idol of Sirrius" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Severing" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Targeting" "Jiquani's Soul Core of Thundering" "Kolr's Hunt" "Kurgal's Gaze" "Medved's Tending" "Opiloti's Soul Core of Assault" "Rabbit Idol" "Rune of Reach" "Saqawal's Rune of Erosion" "Serle's Triumph" "Soul Core of Atmohua" "Soul Core of Azcapa" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Tacati" "Soul Core of Zantipi" "Tzamoto's Soul Core of Ferocity" "Uhtred's Sidereus" "Vorana's Carnage" "Warding Rune of Nourishment" "Xopec's Soul Core of Power"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 245 105 90 255
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Pentagon
+
+Show 
+Class "Augment"
+BaseType "Ancient Rune of Detonation" "Ancient Rune of Prowess" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Inoculation" "Bear Idol" "Betrayal of Aldur" "Breath of Aldur" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Greater Rune of Nobility" "Greater Rune of Tithing" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Eeshta" "Idol of Egrin" "Idol of Eramir" "Idol of Grold" "Idol of Kraityn" "Idol of Maxarius" "Idol of Oak" "Idol of Silk" "Idol of the Martyr" "Idol of the Pharisee" "Idol of the Sycophant" "Idol of Thruldana" "Idol of Yeena" "Ire of Aldur" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Quaking" "Katla's Gloom" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Primate Idol" "Quipolatl's Soul Core of Flow" "Rune of Acrobatics" "Rune of Consistency" "Rune of Culmination" "Rune of Foundations" "Rune of Renown" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Rune of Vital Flame" "Rune of Vitality" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Soul Core of Jiquani" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Zalatl" "Stag Idol" "Stoat Idol" "Tacati's Soul Core of Affliction" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 245 105 90 255
+	PlayAlertSound 2 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Pentagon
+
+Show 
+Class "Augment"
+BaseType "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of the Horde" "Jiquani's Soul Core of Rallying" "Lady Hestra's Rune of Winter" "Snake Idol" "Soul Core of Xopec"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 245 139 87 255
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 1 Yellow Pentagon
+
+Show 
+Class "Augment"
+BaseType  "Ancient Rune of Retaliation" "Boar Idol" "Cat Idol" "Greater Adept Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Jiquani's Soul Core of Squalls" "Rune of Accumulation" "Rune of Confrontation" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Obsession"
+	SetFontSize 40
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 240 180 100 255
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 2 White Pentagon
+
+Show
+Class "Augment"
+BaseType "Greater Body Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Stone Rune" 
+	SetFontSize 40
+	SetTextColor 240 207 132
+	SetBorderColor 240 207 132
+	PlayEffect White Temp
+	MinimapIcon 2 Grey Pentagon
+
+Show
+Class "Augment"
+BaseType "Adept Rune" "Body Rune" "Charging Rune" "Desert Rune" "Glacial Rune" "Inspiration Rune" "Iron Rune" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Charging Rune" "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Iron Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Stone Rune" "Lesser Storm Rune"  "Lesser Ward Rune" "Mind Rune" "Rebirth Rune" "Resolve Rune" "Robust Rune" "Stone Rune" "Storm Rune" "Ward Rune"
+	SetFontSize 30
+	SetTextColor 220 175 132
+	SetBorderColor 220 175 132
+
+Show 
+Class "Augment"
+BaseType "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Inoculation" "Bear Idol" "Betrayal of Aldur" "Boar Idol" "Body Rune" "Breath of Aldur" "Cat Idol" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Greater Body Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Rune of Nobility" "Greater Rune of Tithing" "Greater Stone Rune" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Eeshta" "Idol of Egrin" "Idol of Eramir" "Idol of Grold" "Idol of Kraityn" "Idol of Maxarius" "Idol of Oak" "Idol of Silk" "Idol of the Martyr" "Idol of the Pharisee" "Idol of the Sycophant" "Idol of Thruldana" "Idol of Yeena" "Inspiration Rune" "Ire of Aldur" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Squalls" "Katla's Gloom" "Lady Hestra's Rune of Winter" "Lesser Body Rune" "Lesser Inspiration Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune"  "Mind Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Primate Idol" "Quipolatl's Soul Core of Flow" "Rebirth Rune" "Rune of Accumulation" "Rune of Acrobatics" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Foundations" "Rune of Renown" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Rune of Vital Flame" "Rune of Vitality" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Snake Idol" "Soul Core of Jiquani" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Stag Idol" "Stoat Idol" "Stone Rune" "Tacati's Soul Core of Affliction" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
+	SetFontSize 20
+	SetBackgroundColor 20 20 0 0
+
+Show 
+Class "Augment"
+	SetFontSize 35
+	SetTextColor 0 255 255 255
+	SetBorderColor 0 255 255 255
+	SetBackgroundColor 255 0 255 255
+	PlayAlertSound 3 300
+	PlayEffect Red
+	MinimapIcon 2 Grey Pentagon
+
+Show
+Class "Augment"
+BaseType "Idol" "Rune" "Soul Core"
+	SetFontSize 35
+	SetTextColor 0 255 255 255
+	SetBorderColor 0 255 255 255
+	SetBackgroundColor 255 0 255 255
+	PlayAlertSound 3 300
+	PlayEffect Red
+	MinimapIcon 2 Grey Pentagon
+
+#####---------------------------------------------------------------------------------------------Campaign---------------------------------------------------------------------------------------------
+
+####---------------------------------------------------------------------------------------------Currency---------------------------------------------------------------------------------------------
+
+##--------------------------------------------------------------Jeweller's Orbs--------------------------------------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Perfect Jeweller's Orb"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 98 56 39 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 0 Brown Circle
+	DisableDropSound True
+	CustomAlertSound "5Ahh_worth.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Greater Jeweller's Orb" 
+	SetFontSize 45
+	SetTextColor 200 200 200 255
+	SetBackgroundColor 98 56 39 255
+	PlayAlertSound 1 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Circle
+	DisableDropSound True
+	CustomAlertSound "3Ahh_beautiful.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Lesser Jeweller's Orb"
+	SetFontSize 45
+	SetTextColor 155 155 155 255
+	SetBackgroundColor 98 56 39 255
+	PlayAlertSound 2 300
+	PlayEffect Brown
+	MinimapIcon 2 Brown Circle
+	DisableDropSound True
+	CustomAlertSound "2Special_mine.mp3" 283
+
+##--------------------------------------------------------------Currency--------------------------------------------------------------
+
+#-------------------------------T0 currency-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Mirror of Kalandra" "Mirror Shard"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 240 90 35 255
+	PlayAlertSound 1 300
+	PlayEffect Grey
+	MinimapIcon 0 White Circle
+	DisableDropSound True
+	CustomAlertSound "5You_did_well.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Orb of Annulment"
+	SetFontSize 40
+	SetTextColor 0 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 1 300
+	PlayEffect White
+	MinimapIcon 1 White Circle
+	DisableDropSound True
+	CustomAlertSound "5Ahh_that.mp3" 283
+
+#-------------------------------T1 currency-------------------------------
+
+Show
+AreaLevel <= 64
+Class "Currency"
+BaseType "Fracturing Orb" "Fracturing Shard"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 255 90 35 255
+	PlayEffect White
+	MinimapIcon 0 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "3Ahh_fascinating.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Divine Orb"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 240 90 35 255
+	PlayAlertSound 1 300
+	PlayEffect Orange
+	MinimapIcon 0 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "4Divine.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Exalted Orb"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 240 90 35 255
+	PlayEffect Orange
+	MinimapIcon 1 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "3Exalted.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Chaos Orb"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 222 176 91 255
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
+	DisableDropSound True
+	CustomAlertSound "3Chaos.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Orb of Chance"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 255 190 75 255
+	SetBorderColor 0 0 0 255
+	PlayEffect Yellow
+	MinimapIcon 1 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "2Uu_brutal.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Orb of Alchemy"
+	SetFontSize 40
+	SetTextColor 0 0 0 255
+	SetBackgroundColor 255 190 75 255
+	SetBorderColor 0 0 0 255
+	PlayEffect Grey
+	MinimapIcon 1 Yellow Circle
+	DisableDropSound True
+	CustomAlertSound "2Uu_brutal.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Vaal Orb"
+	SetFontSize 40
+	SetTextColor 225 0 0 255
+	SetBackgroundColor 74 10 10 255
+	PlayEffect Red
+	MinimapIcon 1 Red Circle
+	DisableDropSound True
+	CustomAlertSound "2Uu_brutal.mp3" 283
+
+#-------------------------------T2 Currency-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Chance Shard"
+	SetFontSize 40
+	SetTextColor 255 255 255 255
+	SetBackgroundColor 255 190 75 255
+	SetBorderColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 2 Orange Circle
+	DisableDropSound True
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Gemcutter's Prism" "Glassblower's Bauble"
+	SetFontSize 40
+	SetTextColor 162 151 207 255
+	SetBackgroundColor 30 190 190 100
+	PlayEffect Pink
+	MinimapIcon 1 Pink Circle
+	DisableDropSound True
+	CustomAlertSound "2Mm_delicious.mp3" 283
+
+
+
+#-------------------------------T3 Currency-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Regal Orb"
+	SetFontSize 40
+	SetTextColor 49 55 143 255
+	SetBackgroundColor 210 143 51 200
+	PlayEffect Yellow
+	MinimapIcon 1 Blue Circle
+	DisableDropSound True
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Regal Shard" 
+	SetFontSize 35
+	SetTextColor 49 55 143 255
+	SetBackgroundColor 210 143 51 200
+	PlayEffect Yellow
+	MinimapIcon 1 Blue Circle
+	DisableDropSound True
+
+#-------------------------------T4 Currency-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Artificer's Orb" 
+SetFontSize 40
+	SetTextColor 20 0 40 255
+	SetBackgroundColor 149 150 155 255
+	PlayAlertSound 2 300
+	PlayEffect Grey
+	MinimapIcon 1 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "2Uh unusual.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Blacksmith's Whetstone" "Armourer's Scrap" "Arcanist's Etcher"
+	SetFontSize 40
+	SetTextColor 20 0 40 255
+	SetBackgroundColor 149 150 155 255
+	PlayAlertSound 2 300
+	PlayEffect Grey
+	MinimapIcon 2 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "1Good.mp3" 283
+
+#-------------------------------T5 Currency-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Artificer's Shard"
+	SetFontSize 40
+	SetTextColor 20 0 40 255
+	SetBackgroundColor 149 150 155 255
+	PlayAlertSound 2 300
+	PlayEffect Grey
+	MinimapIcon 2 Grey Circle
+	DisableDropSound True
+	CustomAlertSound "1.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Orb of Augmentation"
+	SetFontSize 35
+	DisableDropSound True
+	SetTextColor 78 180 255 185
+	PlayEffect Blue
+	MinimapIcon 2 Blue Circle
+	CustomAlertSound "1.mp3" 283
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Orb of Transmutation" "Transmutation Shard" 
+	SetFontSize 35
+	DisableDropSound True
+	SetTextColor 58 95 170 255
+	PlayEffect Blue
+	MinimapIcon 2 Blue Circle
+	CustomAlertSound "1.mp3" 283
+
+#-------------------------------T4 Currency-------------------------------
+
+Show
+AreaLevel <= 17
+Class "Currency"
+BaseType "Scroll of Wisdom" 
+	SetFontSize 35
+	MinimapIcon 2 Brown Circle
+
+Hide
+Class "Currency"
+BaseType "Scroll of Wisdom" 
+
+#-------------------------------Gold-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+BaseType "Gold"
+	SetFontSize 25
+	DisableDropSound True
+
+#-------------------------------Catch All Currency-------------------------------
+
+Show 
+AreaLevel <= 64
+Class "Currency"
+	MinimapIcon 2 Grey Circle
+	SetFontSize 40
+
+####---------------------------------------------------------------------------------------------GEMs---------------------------------------------------------------------------------------------
 
 ##--------------------------------------------------------------Spirit--------------------------------------------------------------
 
 Show
+AreaLevel <= 64
 BaseType "Uncut Spirit"
 	SetFontSize 35
 	SetTextColor 171 230 249 255
 	PlayEffect Cyan
-	MinimapIcon 1 Cyan Triangle
+MinimapIcon 1 Cyan Triangle
+
+Show
+AreaLevel <= 64
+BaseType "Spirit"
+	SetFontSize 35
+	SetTextColor 171 230 249 255
+	PlayEffect Cyan
+	MinimapIcon 2 Cyan Triangle
 
 ##--------------------------------------------------------------Skill--------------------------------------------------------------
 
 Show
+AreaLevel <= 64
 BaseType "Uncut Skill"
 	SetFontSize 35
 	SetTextColor 255 255 255 255
 	PlayEffect White
 	MinimapIcon 1 White Triangle
+
+Show
+AreaLevel <= 64
+BaseType "Skill"
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 2 White Triangle
 	
 ##--------------------------------------------------------------Support--------------------------------------------------------------
 
 Show
+AreaLevel <= 64
 BaseType "Uncut Support"	
 	SetFontSize 35
-	SetTextColor 255 255 255 255
+	SetTextColor 165 165 165 255
 	PlayEffect Grey
 	MinimapIcon 1 Grey Triangle
 
-##--------------------------------------------------------------Catch All Uncut--------------------------------------------------------------
+Show
+AreaLevel <= 64
+BaseType "Support"	
+	SetFontSize 35
+	SetTextColor 165 165 165 255
+	PlayEffect Grey
+	MinimapIcon 2 Grey Triangle
+
+##--------------------------------------------------------------Catch All--------------------------------------------------------------
 	
 Show
+AreaLevel <= 64
 BaseType "Uncut"
 	SetFontSize 35
 	SetTextColor 255 255 255 255
 	PlayEffect White
 	MinimapIcon 1 White Triangle
+	
+Show
+AreaLevel <= 64
+Class "Gem"
+	SetFontSize 35
+	SetTextColor 255 255 255 255
+	PlayEffect White
+	MinimapIcon 1 White Triangle
 
-###---------------------------------------------------------------------------------------------Gear---------------------------------------------------------------------------------------------
+####---------------------------------------------------------------------------------------------Gear--------------------------------------------------------------
+
+###--------------------------------------------------------------Jewels--------------------------------------------------------------
+
+##-------------------------------Catch Special------------------------------
+
+#-------------------------------Unique------------------------------
 
 Show 
+Class "Jewel"
 Rarity Unique
-	SetFontSize 45
+	SetFontSize 35
+	PlayEffect Brown
+	MinimapIcon 1 Brown Diamond
+
+##-------------------------------Time-Lost-------------------------------
+
+Show 
+Class "Jewel"
+BaseType "Time-Lost Emerald"
+	SetFontSize 35
+	PlayEffect Green
+	MinimapIcon 1 Green Diamond
+
+Show 
+Class "Jewel"
+BaseType "Time-Lost Ruby"
+	SetFontSize 35
+	PlayEffect Red
+	MinimapIcon 1 Red Diamond
+
+Show 
+Class "Jewel"
+BaseType "Time-Lost Sapphire"
+	SetFontSize 35
+	PlayEffect Blue
+	MinimapIcon 1 Cyan Diamond
+
+Show 
+Class "Jewel"
+BaseType "Time-Lost Diamond"
+	SetFontSize 35
+	PlayEffect White
+	MinimapIcon 1 White Diamond
+
+##-------------------------------Basic-------------------------------
+
+Show 
+Class "Jewel"
+BaseType "Emerald"
+	SetFontSize 35
+	PlayEffect Green
+	MinimapIcon 1 Green Diamond	
+
+Show 
+Class "Jewel"
+BaseType "Ruby"
+	SetFontSize 35
+	PlayEffect Red
+	MinimapIcon 1 Red Diamond
+
+Show 
+Class "Jewel"
+BaseType "Sapphire" 
+	SetFontSize 35
+	PlayEffect Blue
+	MinimapIcon 1 Cyan Diamond	
+
+Show 
+Class "Jewel" 
+BaseType "Diamond" 
+	SetFontSize 35
+	PlayEffect White
+	MinimapIcon 1 White Diamond
+
+
+###--------------------------------------------------------------Jewelry--------------------------------------------------------------
+
+##-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
+Class "Ring" "Amulet" "Belt"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	MinimapIcon 1 Brown Diamond
+	CustomAlertSound "2Multibase uniques.mp3" 283
+DisableDropSound True
+
+##-------------------------------Rare-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Rare
+Class "Ring" "Amulet" "Belt"
+Quality > 0
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 Yellow Diamond
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Rare
+Class "Ring" "Amulet" "Belt"
+Sockets > 0
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Yellow Diamond
+DisableDropSound True
+
+#-------------------------------Base-------------------------------
+
+Show 
+AreaLevel <= 64
+Rarity Rare
+Class "Ring" "Amulet" "Belt"
+	SetFontSize 30
+	MinimapIcon 2 Yellow Diamond
+DisableDropSound True
+
+##-------------------------------Magic-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Magic
+Class "Ring" "Amulet" "Belt"
+Quality > 0
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 Blue Diamond
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Magic
+Class "Ring" "Amulet" "Belt"
+Sockets > 0
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Blue Diamond
+DisableDropSound True
+
+#-------------------------------Base-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Magic
+Class "Ring" "Amulet" "Belt"
+	SetFontSize 30
+	MinimapIcon 2 Blue Diamond
+DisableDropSound True
+
+##-------------------------------Normal-------------------------------
+
+#-------------------------------Quality-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Ring" "Amulet" "Belt"
+Quality > 0
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 Grey Diamond
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Ring" "Amulet" "Belt"
+Sockets > 0
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Diamond
+DisableDropSound True
+
+#-------------------------------Base-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Ring" "Amulet" "Belt"
+	SetFontSize 30
+	MinimapIcon 2 Grey Diamond
+DisableDropSound True
+
+###--------------------------------------------------------------Melle Weapons--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
+Class "Mace" "Quarter" "Spears" "Talisman"
+	SetFontSize 30
 	PlayAlertSound 3 300
 	PlayEffect Brown
-	MinimapIcon 1 Brown Hexagon
-	DisableDropSound True
+	MinimapIcon 1 Brown Kite
 	CustomAlertSound "2Multibase uniques.mp3" 283
+DisableDropSound True
+
+#-------------------------------Quality-------------------------------
 
 Show
-Sockets > 0
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Mace" "Staff" "Quarter" "Crossbow" "Wand" "Sceptre" "Foci" "Quiver" "Belt" "Bows" "Ring" "Amulet" "Flask" "Charm" "Spears" "Bucklers"
-	SetFontSize 35
-	MinimapIcon 1 Grey Pentagon
-	PlayEffect Grey
-	DisableDropSound True
-
-Show
+Class "Mace" "Quarter" "Spears" "Talisman"
 Quality > 0
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Mace" "Staff" "Quarter" "Crossbow" "Wand" "Sceptre" "Foci" "Quiver" "Belt" "Bows" "Ring" "Amulet" "Flask" "Charm" "Spears" "Bucklers"
-	SetFontSize 35
-	MinimapIcon 1 White Hexagon
-	PlayEffect Grey
-	DisableDropSound True
-
-Show 
-Rarity Rare
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Mace" "Staff" "Quarter" "Crossbow" "Wand" "Sceptre" "Foci" "Quiver" "Belt" "Bows" "Ring" "Amulet" "Flask" "Charm" "Spears" "Bucklers"
+AreaLevel > 13
+AreaLevel <= 64
 	SetFontSize 30
-	MinimapIcon 2 Yellow Hexagon
-	DisableDropSound True
+	PlayEffect White
+	MinimapIcon 1 White Kite
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Class "Mace" "Quarter" "Spears" "Talisman"
+Sockets > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+##-------------------------------Two-handed Maces-------------------------------
+
+#-------------------------------Totemic Greatclub-------------------------------
+
+Show
+Rarity Rare
+BaseType "Totemic Greatclub"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
 
 Show
 Rarity Magic
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Mace" "Staff" "Quarter" "Crossbow" "Wand" "Sceptre" "Foci" "Quiver" "Belt" "Bows" "Ring" "Amulet" "Flask" "Charm" "Spears" "Bucklers"
+BaseType "Totemic Greatclub"
+ItemLevel <= 53
 	SetFontSize 30
-	MinimapIcon 2 Blue Hexagon
-	DisableDropSound True
-	
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
 Show
 Rarity Normal
-Class "Body" "Helmet" "Boots" "Gloves" "Shields" "Mace" "Staff" "Quarter" "Crossbow" "Wand" "Sceptre" "Foci" "Quiver" "Belt" "Bows" "Ring" "Amulet" "Flask" "Charm" "Spears" "Bucklers"
+BaseType "Totemic Greatclub"
+ItemLevel <= 53
 	SetFontSize 30
-	MinimapIcon 2 Grey Hexagon
-	DisableDropSound True
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Pointed Maul-------------------------------
 
 Show
+Rarity Rare
+BaseType "Pointed Maul"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Pointed Maul"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Pointed Maul"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Crumbling Maul-------------------------------
+
+Show
+Rarity Rare
+BaseType "Crumbling Maul"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Crumbling Maul"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Crumbling Maul"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Leaden Greathammer-------------------------------
+
+Show
+Rarity Rare
+BaseType "Leaden Greathammer"
+ItemLevel <= 37
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Leaden Greathammer"
+ItemLevel <= 37
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Leaden Greathammer"
+ItemLevel <= 37
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Temple Maul-------------------------------
+
+Show
+Rarity Rare
+BaseType "Temple Maul"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Temple Maul"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Temple Maul"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Cultist Greathammer-------------------------------
+
+Show
+Rarity Rare
+BaseType "Cultist Greathammer"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Cultist Greathammer"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Cultist Greathammer"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Studded Greatclub-------------------------------
+
+Show
+Rarity Rare
+BaseType "Studded Greatclub"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Studded Greatclub"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Studded Greatclub"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Forge Maul-------------------------------
+
+Show
+Rarity Rare
+BaseType "Forge Maul"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Forge Maul"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Forge Maul"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Oak Greathammer-------------------------------
+
+Show
+Rarity Rare
+BaseType "Oak Greathammer"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Oak Greathammer"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Oak Greathammer"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Felled Greatclub-------------------------------
+
+Show
+Rarity Rare
+BaseType "Felled Greatclub"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Felled Greatclub"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Felled Greatclub"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+##-------------------------------One-handed Maces-------------------------------
+
+#-------------------------------Jade Club-------------------------------
+
+Show
+Rarity Rare
+BaseType "Jade Club"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity  Magic
+BaseType "Jade Club"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Jade Club"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Morning Star-------------------------------
+
+Show
+Rarity Rare
+BaseType "Morning Star"
+ItemLevel <= 48
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Morning Star"
+ItemLevel <= 48
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Morning Star"
+ItemLevel <= 48
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Construct Hammer-------------------------------
+
+Show
+Rarity Rare
+BaseType "Construct Hammer"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Construct Hammer"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Construct Hammer"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Brigand Mace-------------------------------
+
+Show
+Rarity Rare
+BaseType "Brigand Mace"
+ItemLevel <= 35
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Brigand Mace"
+ItemLevel <= 35
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Brigand Mace"
+ItemLevel <= 35
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Plated Mace-------------------------------
+
+Show
+Rarity Rare
+BaseType "Plated Mace"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Plated Mace"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Plated Mace"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Warpick-------------------------------
+
+Show
+Rarity Rare
+BaseType "Warpick"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Warpick"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Warpick"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Spiked Club-------------------------------
+
+Show
+Rarity Rare
+BaseType "Spiked Club"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Spiked Club"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Spiked Club"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Slim Mace-------------------------------
+
+Show
+Rarity Rare
+BaseType "Slim Mace"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Slim Mace"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Slim Mace"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Smithing Hammer-------------------------------
+
+Show
+Rarity Rare
+BaseType "Smithing Hammer"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Smithing Hammer"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal Magic
+BaseType "Smithing Hammer"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Wooden Club-------------------------------
+
+Show
+Rarity Rare
+BaseType "Wooden Club"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Wooden Club"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Wooden Club"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+##-------------------------------Spears-------------------------------
+
+
+#-------------------------------Seaglass Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Seaglass Spear"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Seaglass Spear"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Seaglass Spear"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Crossblade Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Crossblade Spear"
+ItemLevel <= 50
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Crossblade Spear"
+ItemLevel <= 50
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Crossblade Spear"
+ItemLevel <= 50
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Broad Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Broad Spear"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Broad Spear"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Broad Spear"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Barbed Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Barbed Spear"
+ItemLevel <= 39
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Barbed Spear"
+ItemLevel <= 39
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Barbed Spear"
+ItemLevel <= 39
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Forked Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Forked Spear"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Forked Spear"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Forked Spear"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------War Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "War Spear"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "War Spear"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "War Spear"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Winged Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Winged Spear"
+ItemLevel <= 20
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Winged Spear"
+ItemLevel <= 20
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Winged Spear"
+ItemLevel <= 20
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Hunting Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Hunting Spear"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Hunting Spear"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Hunting Spear"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Ironhead Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Ironhead Spear"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Ironhead Spear"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Ironhead Spear"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Hardwood Spear-------------------------------
+
+Show
+Rarity Rare
+BaseType "Hardwood Spear"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Hardwood Spear"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Hardwood Spear"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+##-------------------------------Talisman-------------------------------
+
+
+#-------------------------------Roaring Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Roaring Talisman"
+ItemLevel <= 58
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Roaring Talisman"
+ItemLevel <= 58
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Roaring Talisman"
+ItemLevel <= 58
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Lumbering Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Lumbering Talisman"
+ItemLevel <= 54
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Lumbering Talisman"
+ItemLevel <= 54
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Lumbering Talisman"
+ItemLevel <= 54
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Voltfang Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Voltfang Talisman"
+ItemLevel <= 51
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Voltfang Talisman"
+ItemLevel <= 51
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Voltfang Talisman"
+ItemLevel <= 51
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Vicious Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Vicious Talisman"
+ItemLevel <= 45
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Vicious Talisman"
+ItemLevel <= 45
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Vicious Talisman"
+ItemLevel <= 45
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Rabid Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Rabid Talisman"
+ItemLevel <= 39
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Rabid Talisman"
+ItemLevel <= 39
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Rabid Talisman"
+ItemLevel <= 39
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Primal Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Primal Talisman"
+ItemLevel <= 33
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Primal Talisman"
+ItemLevel <= 33
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Primal Talisman"
+ItemLevel <= 33
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Frenzied Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Frenzied Talisman"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Frenzied Talisman"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Frenzied Talisman"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Familial Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Familial Talisman"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Familial Talisman"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Familial Talisman"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Cinderbark Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Cinderbark Talisman"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Cinderbark Talisman"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Cinderbark Talisman"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Nettle Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Nettle Talisman"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Nettle Talisman"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Nettle Talisman"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Changeling Talisman-------------------------------
+
+Show
+Rarity Rare
+BaseType "Changeling Talisman"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Changeling Talisman"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Changeling Talisman"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+##-------------------------------Quarter-------------------------------
+
+#-------------------------------Smooth Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Smooth Quarterstaff"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Smooth Quarterstaff"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Smooth Quarterstaff"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Hefty Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Hefty Quarterstaff"
+ItemLevel <= 48
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Hefty Quarterstaff"
+ItemLevel <= 48
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Hefty Quarterstaff"
+ItemLevel <= 48
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Barrier Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Barrier Quarterstaff"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Barrier Quarterstaff"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Barrier Quarterstaff"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Slicing Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Slicing Quarterstaff"
+ItemLevel <= 36
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Slicing Quarterstaff"
+ItemLevel <= 36
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Slicing Quarterstaff"
+ItemLevel <= 36
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Steelpoint Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Steelpoint Quarterstaff"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Steelpoint Quarterstaff"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Steelpoint Quarterstaff"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Crescent Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Crescent Quarterstaff"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Crescent Quarterstaff"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Crescent Quarterstaff"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Crackling Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Crackling Quarterstaff"
+ItemLevel <= 19
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Crackling Quarterstaff"
+ItemLevel <= 19
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Crackling Quarterstaff"
+ItemLevel <= 19
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Gothic Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Gothic Quarterstaff"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Gothic Quarterstaff"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Gothic Quarterstaff"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Long Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Long Quarterstaff"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Long Quarterstaff"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Long Quarterstaff"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+#-------------------------------Wrapped Quarterstaff-------------------------------
+
+Show
+Rarity Rare
+BaseType "Wrapped Quarterstaff"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Yellow Kite
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Wrapped Quarterstaff"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Blue Kite
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Wrapped Quarterstaff"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Grey Kite
+DisableDropSound True
+
+##-------------------------------Catch All Normal Magic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+AreaLevel <= 64
+Rarity Rare
+Class "Mace" "Quarter" "Spears" "Talisman"
+	SetFontSize 25
+DisableDropSound True
+
+#-------------------------------Magic-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Magic
+Class "Mace" "Quarter" "Spears" "Talisman"
+	SetFontSize 25
+DisableDropSound True
+
+#-------------------------------Normal-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Mace" "Quarter" "Spears" "Talisman"
+	SetFontSize 25
+DisableDropSound True
+
+###--------------------------------------------------------------Caster Weapons--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
+Class "Staff" "Wand" "Sceptre"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	MinimapIcon 1 Brown Moon
+	CustomAlertSound "2Multibase uniques.mp3" 283
+DisableDropSound True
+
+#-------------------------------Quality-------------------------------
+
+Show
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+Quality > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White Moon
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+Sockets > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Moon
+DisableDropSound True
+
+##-------------------------------Catch All Normal Nagic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+Rarity Rare
+Class "Staff" "Wand" "Sceptre"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Yellow Moon
+DisableDropSound True
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Staff" "Wand" "Sceptre"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Blue Moon
+DisableDropSound True
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Staff" "Wand" "Sceptre"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Moon
+DisableDropSound True
+
+###--------------------------------------------------------------Ranged Weapons--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Cross
+	CustomAlertSound "2Multibase uniques.mp3" 283
+DisableDropSound True
+
+#-------------------------------Quality-------------------------------
+
+Show
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+Quality > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White Cross
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+Sockets > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+
+##-------------------------------Bows-------------------------------
+
+
+#-------------------------------Tribal Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Tribal Bow"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Tribal Bow"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Tribal Bow"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Artillery Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Artillery Bow"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Artillery Bow"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Artillery Bow"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Zealot Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Zealot Bow"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Zealot Bow"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Zealot Bow"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Cultist Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Cultist Bow"
+ItemLevel <= 38
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Cultist Bow"
+ItemLevel <= 38
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Cultist Bow"
+ItemLevel <= 38
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Dualstring Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Dualstring Bow"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Dualstring Bow"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Dualstring Bow"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Composite Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Composite Bow"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Composite Bow"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Composite Bow"
+ItemLevel <= 27
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Recurve Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Recurve Bow"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Recurve Bow"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Recurve Bow"
+ItemLevel <= 21
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Warden Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Warden Bow"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Warden Bow"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Warden Bow"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Shortbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Shortbow"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Shortbow"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Shortbow"
+ItemLevel <= 10
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Crude Bow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Crude Bow"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Crude Bow"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Crude Bow"
+ItemLevel <= 4
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+##-------------------------------Crossbows-------------------------------
+
+#-------------------------------Piercing Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Piercing Crossbow"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Piercing Crossbow"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Piercing Crossbow"
+ItemLevel <= 53
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Blackfire Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Blackfire Crossbow"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Blackfire Crossbow"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Blackfire Crossbow"
+ItemLevel <= 49
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Construct Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Construct Crossbow"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Construct Crossbow"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Construct Crossbow"
+ItemLevel <= 44
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Bombard Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Bombard Crossbow"
+ItemLevel <= 37
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Bombard Crossbow"
+ItemLevel <= 37
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Bombard Crossbow"
+ItemLevel <= 37
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Alloy Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Alloy Crossbow"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Alloy Crossbow"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Alloy Crossbow"
+ItemLevel <= 32
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Dyad Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Dyad Crossbow"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Dyad Crossbow"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Dyad Crossbow"
+ItemLevel <= 25
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Varnished Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Varnished Crossbow"
+ItemLevel <= 19
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Varnished Crossbow"
+ItemLevel <= 19
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Varnished Crossbow"
+ItemLevel <= 19
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Sturdy Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Sturdy Crossbow"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Sturdy Crossbow"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Sturdy Crossbow"
+ItemLevel <= 15
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Tense Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Tense Crossbow"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Tense Crossbow"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Tense Crossbow"
+ItemLevel <= 9
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+#-------------------------------Makeshift Crossbow-------------------------------
+
+Show
+Rarity Rare
+BaseType "Makeshift Crossbow"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Yellow Cross
+DisableDropSound True
+
+Show
+Rarity Magic
+BaseType "Makeshift Crossbow"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Blue Cross
+DisableDropSound True
+
+Show
+Rarity Normal
+BaseType "Makeshift Crossbow"
+ItemLevel <= 3
+	SetFontSize 30
+	MinimapIcon 1 Grey Cross
+DisableDropSound True
+
+##-------------------------------Quivers-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+AreaLevel <= 64
+Rarity Rare
+Class "Quiver"
+	SetFontSize 30
+	MinimapIcon 2 Yellow Cross
+DisableDropSound True
+
+#-------------------------------Magic-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Magic
+Class "Quiver"
+	SetFontSize 30
+	MinimapIcon 2 Blue Cross
+DisableDropSound True
+
+#-------------------------------Normal-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Quiver"
+	SetFontSize 30
+	MinimapIcon 2 Grey Cross
+DisableDropSound True
+
+##-------------------------------Catch All Normal Magic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+AreaLevel <= 64
+Rarity Rare
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 30
+DisableDropSound True
+
+#-------------------------------Magic-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Magic
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 30
+DisableDropSound True
+
+#-------------------------------Normal-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Crossbow" "Quiver" "Bow"
+	SetFontSize 30
+DisableDropSound True
+
+
+###--------------------------------------------------------------Offhands--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Unique-------------------------------
+
+
+Show
+Rarity Unique
+Class "Shields" "Foci" "Bucklers"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	MinimapIcon 1 Brown UpsideDownHouse
+	CustomAlertSound "2Multibase uniques.mp3" 283
+DisableDropSound True
+
+#-------------------------------Quality-------------------------------
+
+Show
+Class "Shields" "Foci" "Bucklers"
+Quality > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White UpsideDownHouse
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+
+Show
+Class "Shields" "Foci" "Bucklers"
+Sockets > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey UpsideDownHouse
+DisableDropSound True
+
+##-------------------------------Catch All Normal Nagic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+Rarity Rare
+Class "Shields" "Foci" "Bucklers"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Yellow UpsideDownHouse
+DisableDropSound True
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Shields" "Foci" "Bucklers"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Blue UpsideDownHouse
+DisableDropSound True
+
+#-------------------------------Normal-------------------------------
+
+Show
+AreaLevel <= 64
+Rarity Normal
+Class "Shields" "Foci" "Bucklers"
+	SetFontSize 30
+	MinimapIcon 2 Grey UpsideDownHouse
+DisableDropSound True
+
+###--------------------------------------------------------------Armour--------------------------------------------------------------
+
+##-------------------------------Catch Special-------------------------------
+
+#-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
+Class "Body" "Helmet" "Boots" "Gloves"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Hexagon
+	CustomAlertSound "2Multibase uniques.mp3" 283
+DisableDropSound True
+
+#-------------------------------Quality-------------------------------
+
+Show
+Class "Body" "Helmet" "Boots" "Gloves"
+Quality > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect White
+	MinimapIcon 1 White Hexagon
+DisableDropSound True
+
+#-------------------------------Sockets-------------------------------
+Show
+Class "Body" "Helmet" "Boots" "Gloves"
+Sockets > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayEffect Grey
+	MinimapIcon 1 Grey Hexagon
+DisableDropSound True
+
+
+##-------------------------------Catch All Normal Nagic Rare-------------------------------
+
+#-------------------------------Rare-------------------------------
+
+Show 
+Rarity Rare
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Yellow Hexagon
+DisableDropSound True
+
+#-------------------------------Magic-------------------------------
+
+Show
+Rarity Magic
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Blue Hexagon
+DisableDropSound True
+
+#-------------------------------Normal-------------------------------
+
+Show
+Rarity Normal
+Class "Body" "Helmet" "Boots" "Gloves"
+AreaLevel <= 64
+	SetFontSize 30
+	MinimapIcon 2 Grey Hexagon
+DisableDropSound True
+
+###--------------------------------------------------------------Flasks--------------------------------------------------------------
+
+##-------------------------------Catch Special------------------------------
+
+#-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
 Class "Flask"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	MinimapIcon 1 Brown Raindrop
+	CustomAlertSound "2Multibase uniques.mp3" 283
 
+#-------------------------------Quality-------------------------------
 
+Show 
+Class "Flask"
+Quality > 0
+AreaLevel > 13
+AreaLevel <= 64
+	SetFontSize 30
+	PlayAlertSound 12 300
+	MinimapIcon 1 White Raindrop
+
+##-------------------------------Mana-------------------------------
+
+#-------------------------------Ultimate-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Ultimate"
+	AreaLevel < 65
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Ultimate"
+
+#-------------------------------Transcendent-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Transcendent"
+	AreaLevel < 60
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Transcendent"
+
+#-------------------------------Gargantuan-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Gargantuan"
+	AreaLevel < 50
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Gargantuan"
+
+#-------------------------------Colossal-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Colossal"
+	AreaLevel < 40
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Colossal"
+
+#-------------------------------Giant-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Giant"
+	AreaLevel < 30
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Giant"
+
+#-------------------------------Grand-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Grand"
+	AreaLevel < 23
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Grand"
+
+#-------------------------------Greater-------------------------------
+
+Show
+	Class "Mana Flasks"
+	BaseType "Greater"
+	AreaLevel < 16
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Greater"
+
+#-------------------------------Medium-------------------------------
+
+Show 
+	Class "Mana Flasks"
+	BaseType "Medium"
+	AreaLevel < 10
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide 
+	Class "Mana Flasks"
+	BaseType "Medium"
+
+#-------------------------------Lesser-------------------------------
+
+Hide
+	Class "Mana Flasks"
+	BaseType "Lesser"
+
+#-------------------------------Catch All Mana------------------------------- 
+
+Show
+AreaLevel <= 64
+Class "Mana Flask"
+	SetFontSize 30
+	SetBorderColor 0 0 120
+	MinimapIcon 2 Blue Raindrop
+
+Hide
+Class "Mana Flask"
+
+##-------------------------------Life-------------------------------
+
+#-------------------------------Ultimate-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Ultimate"
+	AreaLevel < 65
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Ultimate"
+
+#-------------------------------Transcendent-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Transcendent"
+	AreaLevel < 60
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Transcendent"
+
+#-------------------------------Gargantuan-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Gargantuan"
+	AreaLevel < 50
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Gargantuan"
+
+#-------------------------------Colossal-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Colossal"
+	AreaLevel < 40
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Colossal"
+
+#-------------------------------Giant-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Giant"
+	AreaLevel < 30
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Giant"
+
+#-------------------------------Grand-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Grand"
+	AreaLevel < 23
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Grand"
+
+#-------------------------------Greater-------------------------------
+
+Show
+	Class "Life Flasks"
+	BaseType "Greater"
+	AreaLevel < 16
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+	Class "Life Flasks"
+	BaseType "Greater"
+
+#-------------------------------Medium-------------------------------
+
+Show 
+	Class "Life Flasks"
+	BaseType "Medium"
+	AreaLevel < 10
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide 
+	Class "Life Flasks"
+	BaseType "Medium"
+
+#-------------------------------Lesser-------------------------------
+
+Hide
+	Class "Life Flasks"
+	BaseType "Lesser"
+
+#-------------------------------Catch All Life------------------------------- 
+
+Show
+AreaLevel <= 64
+Class "Life Flask"
+	SetFontSize 30
+	SetBorderColor 120 0 0
+	MinimapIcon 2 Red Raindrop
+
+Hide
+Class "Life Flask"
+
+###--------------------------------------------------------------Charms--------------------------------------------------------------
+
+##-------------------------------Catch Special------------------------------
+
+#-------------------------------Unique-------------------------------
+
+Show
+Rarity Unique
+Class "Charm"
+	SetFontSize 30
+	PlayAlertSound 3 300
+	MinimapIcon 1 Brown Raindrop
+	CustomAlertSound "2Multibase uniques.mp3" 283
+
+#-------------------------------Quality-------------------------------
+
+Show 
+Class "Charm"
+Quality > 0
+	SetFontSize 30
+	PlayAlertSound 11 300
+	MinimapIcon 1 White Raindrop
+
+##-------------------------------Regular Charms------------------------------
+
+#-------------------------------Good Ones-------------------------------
+
+Show
+Class "Charms"
+BaseType "Amethyst Charm" "Antidote Charm" "Dousing Charm" "Golden Charm" "Grounding Charm" "Stone Charm" "Thawing Charm"
+AreaLevel < 65
+	SetFontSize 30
+	SetBorderColor 100 100 100
+	MinimapIcon 1 Grey Raindrop
+
+#-------------------------------Catch All-------------------------------
+
+Show 
+Class "Charms"
+	AreaLevel < 65
+	SetFontSize 25
+	SetBorderColor 100 100 100
+	MinimapIcon 2 Grey Raindrop
+
+Hide
+Class "Charms"
+
+#####---------------------------------------------------------------------------------------------Highlight Unknown and Error---------------------------------------------------------------------------------------------
+
+Show
+SetFontSize 45
+SetTextColor 255 0 0 255
+SetBorderColor 255 0 0 195
+SetBackgroundColor 255 0 0 72
+	PlayAlertSound 3 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
